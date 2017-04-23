@@ -20,3 +20,32 @@ If you have more than one motor controller or other module, how do you tell whic
 3. You have the entire configuration file in front of you with super intuitive organization!
 
 ![](/SCHS-Robotics/Software-Wiki/blob/master/Images/XmlConfigurationFile.png)
+
+
+## Using I2C ("eye squared see") Sensors
+**Challenge**: OMFG WHY ARE THESE SENSORS RETURNING JUNK DATA?!?!?
+
+You are in the right place if you are using more than one of the same sensor, and it plugs into the I2C port on the Device interface Module.
+
+How I2C works: It communicates with each sensor via its I2C address. All sensors of the same type (Color, Range, etc.) have the same I2C address by default. If you have more than one, it can’t differentiate between them.
+
+**Solution Part 1**: Change the I2C addresses of the sensors. If the sensors already are set with different I2C addresses, skip to Solution Part 2.
+
+0. Download Core Device Discovery.
+1. Swap out the mini to micro USB cable on the Core Power Module with a mini to regular USB cable. Plug it in to your computer.
+2. Turn the power on, open Core Device Discovery, and click “Refresh.”
+3. Find the Device Interface Module and click “Advanced.”
+4. Make sure only the sensor you want to change is plugged in. Find the “Address List” and click “Refresh List.”
+5. Under “Change Address,” enter the current address you see under “Address List” and enter a new address. The new address doesn’t matter too much. You may simply add 1 to the first digit (after the 0x), for example.
+6. Do this for any I2C sensors if you are using more than one. You can leave one unchanged, they just have to be different from each other.
+7. LABEL EACH SENSOR WITH ITS I2C ADDRESS.
+
+**Solution Part 2**: Specify the I2C address of each sensor in the code (this is why labeling is important).
+
+```Java
+ColorSensor colorSensor1;
+I2cAddr colorSensor1I2c = I2cAddr.create8bit(0x4c);// replace "0x4c" with the actual address
+
+colorSensor1 = hardwareMap.colorSensor.get("colorSensor1");
+colorSensor1.setI2cAddress(colorSensor1I2c);
+```
