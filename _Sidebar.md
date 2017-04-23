@@ -1,6 +1,6 @@
-####### [Home](/SCHS-Robotics/Software-Wiki/wiki/Home)
+###### [Home](/SCHS-Robotics/Software-Wiki/wiki/Home)
 
-####### [Integrating with Electronics](/SCHS-Robotics/Software-Wiki/wiki/Integrating-with-Electronics)
+###### [Integrating with Electronics](/SCHS-Robotics/Software-Wiki/wiki/Integrating-with-Electronics)
 
 * [Keeping Track of Modules](/SCHS-Robotics/Software-Wiki/wiki/Integrating-with-Electronics#keeping-track-of-modules)
 
