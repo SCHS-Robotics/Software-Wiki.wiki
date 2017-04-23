@@ -68,7 +68,7 @@ rangeSensor1.setI2cAddress(rangeSensor1I2c);
 BUT for some reason, trying to use a non-default I2C address doesn’t actually work. The source of the bug seems to be one simple line in the ModernRoboticsI2cRangeSensor class. 
 
 **Solution**: Copy the ModernRoboticsI2cRangeSensor code into your own class and fix the bug.
-1. Simply type “ModernRoboticsI2cRangeSensor” on a random new line in your code. Press Command/CTRL and click on the class name to open it in a new tab.
+1. In Android Studio, simply type “ModernRoboticsI2cRangeSensor” on a random new line in your code. Press Command/CTRL and click on the class name to open it in a new tab.
 2. Command+A or CTRL+A to select the entire class.
 3. Right click on your teamcode package and create a New Java Class. Name it “RangeSensor” or “MyRangeSensor” or something like that.
 4. Delete everything in the newly-generated class except for the package declaration.
