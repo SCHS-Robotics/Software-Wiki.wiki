@@ -18,4 +18,5 @@ If you have more than one motor controller or other module, how do you tell whic
 1. Plug in the phone to your computer and make sure the phone is set up to transfer media.
 2. Find the “FIRST” folder on the phone and find the xml file with the name of your configuration. Drag to somewhere on your computer. Drag back to the phone when done editing.
 3. You have the entire configuration file in front of you with super intuitive organization!
+
 ![](/SCHS-Robotics/Software-Wiki/blob/master/Images/XmlConfigurationFile.png)
