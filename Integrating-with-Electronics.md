@@ -1,4 +1,4 @@
-# Keeping Track of Modules
+## Keeping Track of Modules
 **Challenge**: When you plug in and scan for modules on the Robot Controller phone, they show up in no particular order. THE ORDER DOES NOT MATCH THE USB PORT ORDER.
 
 If you have more than one motor controller or other module, how do you tell which is which?
@@ -9,7 +9,7 @@ If you have more than one motor controller or other module, how do you tell whic
 3. It’s pretty easy and will pay off at the beginning of the season when electronics are constantly changing.
 
 
-# Changing the Configuration File
+## Changing the Configuration File
 **Challenge**: In order to edit a configuration file on the phone, you have to deal with navigating through the file structure and typing on a phone keyboard.
 
 **Solution**: Edit it on a computer.
