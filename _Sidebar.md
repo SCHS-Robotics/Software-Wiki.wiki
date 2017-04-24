@@ -9,3 +9,13 @@
 * [Using I2C Sensors](/SCHS-Robotics/Software-Wiki/wiki/Integrating-with-Electronics#using-i2c-eye-squared-see-sensors)
 
 * [Using Multiple Range Sensors](/SCHS-Robotics/Software-Wiki/wiki/Integrating-with-Electronics#using-multiple-range-sensors)
+
+[OpMode Basics](/SCHS-Robotics/Software-Wiki/wiki/OpMode-Basics)
+
+* [The Standard OpMode](/SCHS-Robotics/Software-Wiki/wiki/OpMode-Basics#the-standard-opmode)
+
+* [The Linear OpMode](/SCHS-Robotics/Software-Wiki/wiki/OpMode-Basics#the-linear-opmode)
+
+  * [Code Basics](/SCHS-Robotics/Software-Wiki/wiki/OpMode-Basics#code-basics)
+
+  * [Telemetry](/SCHS-Robotics/Software-Wiki/wiki/OpMode-Basics#telemetry)
