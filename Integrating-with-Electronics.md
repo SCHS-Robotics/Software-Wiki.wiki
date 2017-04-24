@@ -92,6 +92,7 @@ public RangeSensor(I2cDeviceSynch deviceClient)
 ```Java
 RangeSensor rangeSensor1;
 I2cAddr rangeSensor1I2c = I2cAddr.create8bit(0x38);// replace "0x38" with the actual address. 0x28 is the default.
+
 I2cDevice rangeDevice1 = hardwareMap.i2cDevice.get("rangeSensor1");
 I2cDeviceSynch rangeReader1 = new I2cDeviceSynchImpl(rangeDevice1, rangeSensor1I2c, false);
 rangeSensor1 = new RangeSensor(rangeReader1);
