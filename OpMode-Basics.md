@@ -40,9 +40,11 @@ Bad:
         telemetry.addData("Status", "Initialized");
         telemetry.update();
         // Driver station reads "Status: Initialized"
+
         telemetry.addData("Alliance", "Red");
         telemetry.update();
         // Driver station reads "Alliance: Red"
+
         telemetry.addData("Program", "Secret Weapon");
         telemetry.update();
         // Driver station reads "Program: Secret Weapon"
@@ -55,6 +57,7 @@ Good:
         telemetry.addData("Alliance", "Red");
         // Driver station shows nothing
         telemetry.addData("Program", "Secret Weapon");
+
         telemetry.update();
         // Driver station reads "Status: Initialized, Alliance: Red, Program: Secret Weapon"
 ```
