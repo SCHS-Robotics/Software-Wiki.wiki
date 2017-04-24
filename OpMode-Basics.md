@@ -23,10 +23,38 @@ As of the 2016-2017 season, the easiest way to create a new LinearOpMode is the 
 4. Read the comments. They explain the basics.
 
 A Linear OpMode has many differences from a standard OpMode, but they are all advantageous for you. :)
+
+### Code Basics
 * The `runOpMode()` method is where all your code goes. Code that comes before `waitForStart()` is equivalent to the `init()` method in a regular OpMode. Anything that comes after is like the `loop()` method, only you have to write your own loops, which brings us to...
 * While loops. Use them for any purpose. BUT, you have to always call `opModeIsActive()`. So `while(someCondition)` would become `while(someCondition && opModeIsActive())`.
   * Also, despite what the comments tell you, it seems you NEVER are required to call `idle()`.
 * The `sleep()` method. Use it to wait for a specified time in milliseconds. It should be interrupted when the program is stopped.
   * If you use the `sleep()` method in another method, it will cause an error. All you have to do in this case is add `throws InterruptedException` after your method declaration, just like you see with `public void runOpMode() throws InterruptedException`.
 
+### Telemetry
+* Telemetry works differently from simply printing out a value. You provide a label for a specific piece of information along with the information itself. Calling `telemetry.addData(caption, value)` sets the value for the specified caption, and overrides the previous value for the same caption. In order to display this information on the diver station, call `telemetry.update()`.
+  * Except there is one catch. `telemetry.update()` will delete any data that was added before the previous call to `telemetry.update()`. This is exactly equivalent to reaching the end of the `loop()` in a standard OpMode. If this sounds confusing, see examples below:
 
+Bad:
+```Java
+        telemetry.addData("Status", "Initialized");
+        telemetry.update();
+        // Driver station reads "Status: Initialized"
+        telemetry.addData("Alliance", "Red");
+        telemetry.update();
+        // Driver station reads "Alliance: Red"
+        telemetry.addData("Program", "Secret Weapon");
+        telemetry.update();
+        // Driver station reads "Program: Secret Weapon"
+```
+
+Good:
+```Java
+        telemetry.addData("Status", "Initialized");
+        // Driver station shows nothing
+        telemetry.addData("Alliance", "Red");
+        // Driver station shows nothing
+        telemetry.addData("Program", "Secret Weapon");
+        telemetry.update();
+        // Driver station reads "Status: Initialized, Alliance: Red, Program: Secret Weapon"
+```
