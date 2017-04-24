@@ -19,3 +19,5 @@
   * [Code Basics](/SCHS-Robotics/Software-Wiki/wiki/OpMode-Basics#code-basics)
 
   * [Telemetry](/SCHS-Robotics/Software-Wiki/wiki/OpMode-Basics#telemetry)
+
+[EONS TO COME (Organizing Code)](/SCHS-Robotics/Software-Wiki/wiki/EONS-TO-COME-(Organizing-Code))
