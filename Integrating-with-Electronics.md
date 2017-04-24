@@ -43,6 +43,7 @@ How I2C works: It communicates with each sensor via its I2C address. All sensors
 **Solution Part 2**: Specify the I2C address of each sensor in the code (this is why labeling is important).
 
 ```Java
+//These variables should be at the top of your class. 
 ColorSensor colorSensor1;
 I2cAddr colorSensor1I2c = I2cAddr.create8bit(0x4c);// replace "0x4c" with the actual address
 
@@ -90,6 +91,7 @@ public RangeSensor(I2cDeviceSynch deviceClient)
 
 8. Almost done! Now here’s how to set up your range sensor with the custom class:
 ```Java
+//These variables should be at the top of your class.
 RangeSensor rangeSensor1;
 I2cAddr rangeSensor1I2c = I2cAddr.create8bit(0x38);// replace "0x38" with the actual address. 0x28 is the default.
 
