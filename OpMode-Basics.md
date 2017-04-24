@@ -37,28 +37,28 @@ A Linear OpMode has many differences from a standard OpMode, but they are all ad
 
 Bad:
 ```Java
-        telemetry.addData("Status", "Initialized");
-        telemetry.update();
-        // Driver station reads "Status: Initialized"
+telemetry.addData("Status", "Initialized");
+telemetry.update();
+// Driver station reads "Status: Initialized"
 
-        telemetry.addData("Alliance", "Red");
-        telemetry.update();
-        // Driver station reads "Alliance: Red"
+telemetry.addData("Alliance", "Red");
+telemetry.update();
+// Driver station reads "Alliance: Red"
 
-        telemetry.addData("Program", "Secret Weapon");
-        telemetry.update();
-        // Driver station reads "Program: Secret Weapon"
+telemetry.addData("Program", "Secret Weapon");
+telemetry.update();
+// Driver station reads "Program: Secret Weapon"
 ```
 
 Good:
 ```Java
-        telemetry.addData("Status", "Initialized");
-        // Driver station shows nothing
-        telemetry.addData("Alliance", "Red");
-        // Driver station shows nothing
-        telemetry.addData("Program", "Secret Weapon");
-        // Driver station shows nothing
+telemetry.addData("Status", "Initialized");
+// Driver station shows nothing
+telemetry.addData("Alliance", "Red");
+// Driver station shows nothing
+telemetry.addData("Program", "Secret Weapon");
+// Driver station shows nothing
 
-        telemetry.update();
-        // Driver station reads "Status: Initialized, Alliance: Red, Program: Secret Weapon"
+telemetry.update();
+// Driver station reads "Status: Initialized, Alliance: Red, Program: Secret Weapon"
 ```
