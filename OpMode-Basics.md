@@ -57,6 +57,7 @@ Good:
         telemetry.addData("Alliance", "Red");
         // Driver station shows nothing
         telemetry.addData("Program", "Secret Weapon");
+        // Driver station shows nothing
 
         telemetry.update();
         // Driver station reads "Status: Initialized, Alliance: Red, Program: Secret Weapon"
