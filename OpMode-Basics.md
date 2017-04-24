@@ -33,7 +33,7 @@ A Linear OpMode has many differences from a standard OpMode, but they are all ad
 
 ### Telemetry
 * Telemetry works differently from simply printing out a value. You provide a label for a specific piece of information along with the information itself. Calling `telemetry.addData(caption, value)` sets the value for the specified caption, and overrides the previous value for the same caption. In order to display this information on the diver station, call `telemetry.update()`.
-  * Except there is one catch. `telemetry.update()` will delete any data that was added before the previous call to `telemetry.update()`. In fact, this method is exactly equivalent to reaching the end of the `loop()` in a standard OpMode. If this sounds confusing, see examples below:
+  * Except there is one catch. `telemetry.update()` will delete any data that was added before the previous call to `telemetry.update()`. In fact, calling this method is exactly equivalent to reaching the end of the `loop()` in a standard OpMode. If this sounds confusing, see examples below:
 
 Bad:
 ```Java
