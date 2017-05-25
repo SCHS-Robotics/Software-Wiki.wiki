@@ -10,7 +10,7 @@ Solution: Inheritance!
 
 Below is a diagram demonstrating a possible way to organize code for the Velocity Vortex game. It looks pretty intuitive, right?
 
-![](/SCHS-Robotics/Software-Wiki/blob/master/Images/softwareOrganization.png)
+![](/SCHS-Robotics/Software-Wiki/blob/master/Images/SoftwareOrganization.png)
 
 Here's how to implement it in code, which is funny because we are specifically not using the Java keyword "implements" and instead using the closely related "extends."
 
