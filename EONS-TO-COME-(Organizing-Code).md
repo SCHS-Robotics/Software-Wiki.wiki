@@ -1,6 +1,6 @@
-8097 = EONS
+**8097 = EONS**
 
-EONS TO COME = Eight O Nine Seven's Trademarked Original Code Organization Method for Efficiency
+**EONS TO COME = Eight O Nine Seven's Trademarked Original Code Organization Method for Efficiency**
 
 EONS TO COME is meant to alleviate code organization problems, the biggest of which is the need for duplicating code. The hope is that its legacy will carry on for eons to come, and yes that is kinda stupid but I still like the acronym.
 
