@@ -6,7 +6,7 @@ EONS TO COME is meant to alleviate code organization problems, the biggest of wh
 
 **Challenge**: You have a red autonomous program and a blue autonomous program. They do pretty much the same thing, but the robot goes left on the red alliance where on the blue alliance it goes right, and vice versa. However, you DON'T want to make 2 different OpModes with nearly identical code. And what if you want many slightly different variations for your autonomous program?
 
-Solution: Inheritance!
+**Solution**: Inheritance!
 
 Below is a diagram demonstrating a possible way to organize code for the Velocity Vortex game. You may wonder what "abstract" means, but otherwise it will hopefully seem pretty straightforward.
 
