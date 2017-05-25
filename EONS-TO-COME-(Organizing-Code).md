@@ -8,7 +8,7 @@ EONS TO COME is meant to alleviate code organization problems, the biggest of wh
 
 **Solution**: Inheritance!
 
-Below is a diagram demonstrating a possible way to organize code for the Velocity Vortex game. You may wonder what "abstract" means, but otherwise it will hopefully seem pretty straightforward.
+Below is a diagram demonstrating a possible way to organize code for the Velocity Vortex game. You may wonder what "abstract" means, but otherwise it should seem pretty straightforward.
 
 ![](/SCHS-Robotics/Software-Wiki/blob/master/Images/SoftwareOrganization.png)
 
