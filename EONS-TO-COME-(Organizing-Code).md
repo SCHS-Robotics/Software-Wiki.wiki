@@ -62,9 +62,18 @@ public abstract class BaseOpMode extends LinearOpMode {
     }
 }
 ```
-### Extending BaseOpMode & Using Abstract Methods
+### Extending BaseOpMode
+1. From now on, whenever you create an OpMode, it will extend BaseOpMode. You may still copy the template OpMode ([OpMode Basics](/SCHS-Robotics/Software-Wiki/wiki/OpMode-Basics)), but make sure the class declaration is:
+    ```Java
+    public class SomeClass extends BaseOpMode
+    ```
+    In many cases, the class will actually extend a different class which itself extends BaseOpMode. This is explained below in SECTION NAME.
+2. Using methods and variables defined in BaseOpMode is as easy as pi. Everything from BaseOpMode is **Inherited** in the new class. Below is an example class, which extends the above example of BaseOpMode.
+```Java
+//TODO
+```
 
-
+### Abstract classes and methods
 
 
 Future topics: Basic Encoders (speed vs power, max rpm, zero power behavior), OpenCV, Buttons and SharedPreferences
