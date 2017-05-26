@@ -25,8 +25,8 @@ Here's how to implement it in code:
     * basic movement methods
     * hardware initialization method(s)
 3. Example of BaseOpMode:
-    ```Java
-    public abstract class BaseOpMode extends LinearOpMode {
+```Java
+public abstract class BaseOpMode extends LinearOpMode {
 
     public final static double DEFAULT_FORWARD_SPEED = 0.75;
     public final static double DEFAULT_DIAGONAL_SPEED = 0.85;
@@ -334,8 +334,8 @@ Here's how to implement it in code:
         initTape();
         initButtons();
     }
-    }
-    ```
+}
+```
 
 
 
