@@ -44,14 +44,7 @@ public abstract class BaseOpMode extends LinearOpMode {
     final double servoInitPos = 0.710;
     final double servoEndPos = 0.324;
 
-    //Basic Movement Methods
-    public void stopRobot() {
-        backLeftMotor.setPower(0);
-        backRightMotor.setPower(0);
-        frontLeftMotor.setPower(0);
-        frontRightMotor.setPower(0);
-    }
-
+    // Basic Movement Methods
     public void goForward(double speed) {
         backLeftMotor.setPower(speed);
         backRightMotor.setPower(-speed);
@@ -59,7 +52,7 @@ public abstract class BaseOpMode extends LinearOpMode {
         frontRightMotor.setPower(-speed);
     }
 
-    //Hardware Initialization
+    // Hardware Initialization
     public void allInit() {
         leftMotor = hardwareMap.dcMotor.get("leftMotor");
         rightMotor = hardwareMap.dcMotor.get("rightMotor");
