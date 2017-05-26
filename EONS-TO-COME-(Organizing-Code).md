@@ -74,6 +74,6 @@ public abstract class BaseOpMode extends LinearOpMode {
 ```
 
 ### Abstract classes and methods
-
+In the diagram above, there are other abstract classes besides BaseOpMode, which provide extra organization. Here's how that works.
 
 Future topics: Basic Encoders (speed vs power, max rpm, zero power behavior), OpenCV, Buttons and SharedPreferences
