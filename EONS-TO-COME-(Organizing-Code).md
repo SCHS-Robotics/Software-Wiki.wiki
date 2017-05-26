@@ -57,7 +57,6 @@ public abstract class BaseOpMode extends LinearOpMode {
         servo = hardwareMap.servo.get("servo");
         colorSensor = hardwareMap.colorSensor.get("colorSensor");
         colorSensor.setI2cAddress(colorI2c);
-
     }
 }
 ```
