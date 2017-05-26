@@ -14,7 +14,7 @@ Below is a diagram demonstrating a possible way to organize code for the Velocit
 
 Here's how to implement it in code:
 
-* It is recommended that you use LinearOpMode as the basis for all of your OpModes, rather than the standard OpMode.
+* It is recommended that you use LinearOpMode as the basis for all of your OpModes, rather than the standard OpMode (See [OpMode Basics](/SCHS-Robotics/Software-Wiki/wiki/OpMode-Basics)).
 
 ### BaseOpMode
 1. Make a class called "BaseOpMode" (better names are welcome) and make it extend LinearOpMode. BUTT WEIGHT! Remember that word "abstract?" BaseOpMode will be an abstract class, meaning it can have anything a regular class can, but is not required to define the ```runOpMode()``` method. This is good, because BaseOpMode will contain a bunch of widely useful variables and methods, but will not define any specific functionality. The purpose of BaseOpMode is to provide more specialized OpModes, things like "Red Autonomous," with generic functionality that doesn't need to be defined every time you make a new OpMode.
