@@ -46,10 +46,8 @@ public abstract class BaseOpMode extends LinearOpMode {
 
     // Basic Movement Methods
     public void goForward(double speed) {
-        backLeftMotor.setPower(speed);
-        backRightMotor.setPower(-speed);
-        frontLeftMotor.setPower(speed);
-        frontRightMotor.setPower(-speed);
+        leftMotor.setPower(speed);
+        rightMotor.setPower(-speed);
     }
 
     // Hardware Initialization
