@@ -26,7 +26,7 @@ Here's how to implement it in code:
     * hardware initialization method(s)
 3. Example of BaseOpMode:
     ```Java
-public abstract class BaseOpMode extends LinearOpMode {
+    public abstract class BaseOpMode extends LinearOpMode {
 
     public final static double DEFAULT_FORWARD_SPEED = 0.75;
     public final static double DEFAULT_DIAGONAL_SPEED = 0.85;
@@ -334,7 +334,7 @@ public abstract class BaseOpMode extends LinearOpMode {
         initTape();
         initButtons();
     }
-}
+    }
     ```
 
 
