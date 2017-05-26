@@ -71,7 +71,7 @@ Here's how to implement it in code:
     RangeSensor rangeSensor;
     //    RangeSensor rightRangeSensor;
     I2cAddr rangeI2c = I2cAddr.create8bit(0x28);
-//    I2cAddr rightRangeI2c = I2cAddr.create8bit(0x38);
+    //    I2cAddr rightRangeI2c = I2cAddr.create8bit(0x38);
 
     final double leftFlapInitPos = 0.710;
     final double rightFlapInitPos = 0.324;
@@ -281,9 +281,9 @@ Here's how to implement it in code:
     public void initRange() {
         //        I2cDevice rightRangeDevice = hardwareMap.i2cDevice.get("rightRange");
         I2cDevice rangeDevice = hardwareMap.i2cDevice.get("range");
-//        I2cDeviceSynch rightRangeReader = new I2cDeviceSynchImpl(rightRangeDevice, rightRangeI2c, false);
+        //        I2cDeviceSynch rightRangeReader = new I2cDeviceSynchImpl(rightRangeDevice, rightRangeI2c, false);
         I2cDeviceSynch rangeReader = new I2cDeviceSynchImpl(rangeDevice, rangeI2c, false);
-//        rightRangeSensor = new RangeSensor(rightRangeReader);
+        //        rightRangeSensor = new RangeSensor(rightRangeReader);
         rangeSensor = new RangeSensor(rangeReader);
 
         rangeServo = hardwareMap.servo.get("rangeServo");
