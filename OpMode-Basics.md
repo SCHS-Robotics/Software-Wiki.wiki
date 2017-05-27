@@ -1,11 +1,11 @@
 ## The Standard OpMode
 As of the 2016-2017 season, the easiest way to create a new OpMode is the following:
 1. In Android Studio, navigate to FtcRobotController > java > org.firstinspires.ftc.robotcontroller > external.samples
-2. Find the "TemplateOpMode_Iterative" class (not the "Linear" one) and copy it.
+2. Find the "TemplateOpMode_Iterative" or "TemplateOpMode_Linear" class and copy it (Which one to use is discussed below).
 3. Paste in your org.firstinspires.ftc.teamcode package and give it a new name.
 4. Read the comments. They explain the basics.
 
-Thank you for being interested in the standard OpMode. Now stop. Please. Why? Because it sucks. Let me explain:
+If you want to use the standard iterative OpMode, stop. Please. Why? Because it sucks. Let me explain:
 * `loop()` is the method where you put your actual instructions. This method is called constantly - as soon as it finishes it starts again, until you hit stop. This comes with some caveats:
   * In addition to running your code, the robot controller must also manage other things such as listening for when the stop button is pressed and updating telemetry on the driver station. These things are only done in between loops.
   * As a result you are forced to format your code in such a way that `loop()` is consistently looping. This means no while loops or sleeps that take a significant amount of time.
