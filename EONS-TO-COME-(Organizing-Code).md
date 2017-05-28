@@ -26,7 +26,7 @@ Here's how to implement it in code:
     * variables for hardware devices
     * basic movement methods
     * hardware initialization method(s)
-3. Example of BaseOpMode:
+Example of BaseOpMode:
 ```Java
 public abstract class BaseOpMode extends LinearOpMode {
     // Constants:
