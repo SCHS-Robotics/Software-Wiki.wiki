@@ -76,28 +76,28 @@ BUT for some reason, trying to use a non-default I2C address doesn’t actually 
 5. Paste the copied text below the package declaration. Then delete the package declaration that was copied in (the one that ends in “modernrobotics”).
 6. There will be a couple places where the name “ModernRoboticsI2cRangeSensor” is used. Change them to the new class name.
 7. Finally, navigate to the constructor and comment out the line that sets the default I2c address:
-```Java
-public RangeSensor(I2cDeviceSynch deviceClient)
-{
-   super(deviceClient, true);
+    ```Java
+    public RangeSensor(I2cDeviceSynch deviceClient)
+    {
+       super(deviceClient, true);
 
-   this.setOptimalReadWindow();
-   // this.deviceClient.setI2cAddress(ADDRESS_I2C_DEFAULT); - Comment this line
-   this.deviceClient.engage();
+       this.setOptimalReadWindow();
+       // this.deviceClient.setI2cAddress(ADDRESS_I2C_DEFAULT); - Comment this line
+       this.deviceClient.engage();
 
-   super.registerArmingStateCallback();
-}
-```
+       super.registerArmingStateCallback();
+    }
+    ```
 
 8. Almost done! Now here’s how to set up your range sensor with the custom class:
-```Java
-//These variables should be at the top of your class.
-RangeSensor rangeSensor1;
-I2cAddr rangeSensor1I2c = I2cAddr.create8bit(0x38);// replace "0x38" with the actual address. If you haven't changed the address, use 0x28.
+    ```Java
+    //These variables should be at the top of your class.
+    RangeSensor rangeSensor1;
+    I2cAddr rangeSensor1I2c = I2cAddr.create8bit(0x38);// replace "0x38" with the actual address. If you haven't changed the address, use 0x28.
 
-I2cDevice rangeDevice1 = hardwareMap.i2cDevice.get("rangeSensor1");
-I2cDeviceSynch rangeReader1 = new I2cDeviceSynchImpl(rangeDevice1, rangeSensor1I2c, false);
-rangeSensor1 = new RangeSensor(rangeReader1);
-```
+    I2cDevice rangeDevice1 = hardwareMap.i2cDevice.get("rangeSensor1");
+    I2cDeviceSynch rangeReader1 = new I2cDeviceSynchImpl(rangeDevice1, rangeSensor1I2c, false);
+    rangeSensor1 = new RangeSensor(rangeReader1);
+    ```
 
 9. Now just use the RangeSensor object like normal. (i.e. `rangeSensor1.rawUltrasonic()`)
