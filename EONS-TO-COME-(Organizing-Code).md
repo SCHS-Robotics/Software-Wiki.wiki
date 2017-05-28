@@ -57,6 +57,7 @@ public abstract class BaseOpMode extends LinearOpMode {
         leftMotor = hardwareMap.dcMotor.get("leftMotor");
         rightMotor = hardwareMap.dcMotor.get("rightMotor");
         servo = hardwareMap.servo.get("servo");
+        servo.setPosition(servoInitPos);
         colorSensor = hardwareMap.colorSensor.get("colorSensor");
         colorSensor.setI2cAddress(colorI2c);
     }
@@ -68,9 +69,27 @@ public abstract class BaseOpMode extends LinearOpMode {
     public class SomeClass extends BaseOpMode
     ```
     In many cases, the class will actually extend a different class which itself extends BaseOpMode. This is explained below in SECTION NAME.
-2. Using methods and variables defined in BaseOpMode is as easy as pi. Everything from BaseOpMode is **Inherited** in the new class. Below is an example class, which extends the above example of BaseOpMode.
+2. Using methods and variables defined in BaseOpMode is as easy as pi. Everything from BaseOpMode is **Inherited** in the new class, which means all methods and variables can be used as normal. Below is an example class, which extends the above example of BaseOpMode.
 ```Java
-//TODO
+@Autonomous(name = "Do Stuff", group = "OpMode")
+public class SomeClass extends BaseOpMode {
+    @Override
+    public void runOpMode() throws InterruptedException {
+        // Initialization
+        allInit(); //method in BaseOpMode
+
+        waitForStart();
+
+        // Go forward for 1 second and moves a servo
+        goForward(1); //method in BaseOpMode
+        sleep(1000);
+        servo.setPosition(servoEndPos); //using variables in BaseOpMode
+
+        while (opModeIsActive()) {
+            idle();
+        }
+    }
+}
 ```
 
 ### Abstract classes and methods
