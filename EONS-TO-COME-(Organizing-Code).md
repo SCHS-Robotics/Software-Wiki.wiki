@@ -70,7 +70,9 @@ public abstract class BaseOpMode extends LinearOpMode {
     public class SomeClass extends BaseOpMode
     ```
     In many cases, the class will actually extend a different class which itself extends BaseOpMode. This is explained below in SECTION NAME.
-2. Using methods and variables defined in BaseOpMode is as easy as pi. Everything from BaseOpMode is **Inherited** in the new class, which means all methods and variables can be used as normal. Below is an example class, which extends the above example of BaseOpMode:
+2. Using methods and variables defined in BaseOpMode is as easy as pi. Everything from BaseOpMode is **Inherited** in the new class, which means all methods and variables can be used as normal.
+
+Here is an example class, which extends the above example of BaseOpMode:
 ```Java
 @Autonomous(name = "Do Stuff", group = "OpMode")
 public class SomeClass extends BaseOpMode {
