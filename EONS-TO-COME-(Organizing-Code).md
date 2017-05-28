@@ -93,6 +93,6 @@ public class SomeClass extends BaseOpMode {
 ```
 
 ### Abstract classes and methods
-In the diagram above, there are other abstract classes besides BaseOpMode, which provide extra organization. Here's how that works:
+In the diagram at the top of the page, there are other abstract classes besides BaseOpMode, which provide extra organization. Here's how that works:
 
 Future topics: Basic Encoders (speed vs power, max rpm, zero power behavior), OpenCV, Buttons and SharedPreferences
