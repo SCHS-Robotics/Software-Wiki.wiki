@@ -1,5 +1,5 @@
-## Keeping Track of Modules
-**Challenge**: When you plug in and scan for modules on the Robot Controller phone, they show up in no particular order. THE ORDER DOES NOT MATCH THE USB PORT ORDER.
+## Keeping Track of Modules (for Modern Robotics)
+**Challenge**: When you plug in and scan for modules on the Robot Controller phone, they show up in no particular order. THE ORDER DOES NOT MATCH THE USB PORT ORDER. (As of the 2016-2017 season)
 
 If you have more than one motor controller or other module, how do you tell which is which?
 
