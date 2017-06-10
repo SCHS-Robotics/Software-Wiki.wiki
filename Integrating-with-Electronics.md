@@ -14,7 +14,7 @@ If you have more than one motor controller or other module, how do you tell whic
 
 **Solution**: Edit it on a computer.
 
-0. [If you are on a Mac, download Android File Transfer.](https://www.android.com/filetransfer/)
+0. If you are on a Mac, download [Android File Transfer](https://www.android.com/filetransfer/).
 1. Plug in the phone to your computer and make sure the phone is set up to transfer media.
 2. Find the “FIRST” folder on the phone and find the xml file with the name of your configuration. Drag to somewhere on your computer. Drag back to the phone when done editing.
 3. You have the entire configuration file in front of you with super intuitive organization!
@@ -31,7 +31,7 @@ How I2C works: It communicates with each sensor via its I2C address. All sensors
 
 **Solution Part 1**: Change the I2C addresses of the sensors. If the sensors already are set with different I2C addresses, skip to Solution Part 2.
 
-0. Download Core Device Discovery.
+0. Download [Core Device Discovery](http://www.modernroboticsinc.com/coredevicediscovery).
 1. Swap out the mini to micro USB cable on the Core Power Module with a mini to regular USB cable. Plug it in to your computer.
 2. Turn the power on, open Core Device Discovery, and click “Refresh.”
 3. Find the Device Interface Module and click “Advanced.”
