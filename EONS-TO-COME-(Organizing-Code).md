@@ -156,8 +156,8 @@ In the diagram at the top of the page, there are other abstract classes besides 
 
 **That's it! Those are all the main parts of EONS TO COME, Eight O Nine Seven's Trademarked Original Code Organization Method for Efficiency. Keep in mind that the examples used here are just examples. Get creative with what you know about inheritance and abstract classes to organize your code intuitively.**
 
-### Other Useful Stuff
-#### More on Inheritance - Terminology
+## Other Useful Stuff
+### More on Inheritance - Terminology
 Some terminology was left out of this to avoid tangents, but this is kind of of important. You should know that when a class extends another class, the base class is called the **superclass** and the class that is extending it is called the **subclass**:
 ```Java
 public class Subclass extends Superclass
