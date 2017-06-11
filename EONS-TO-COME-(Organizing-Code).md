@@ -88,7 +88,8 @@ public class SomeClass extends BaseOpMode {
         sleep(1000);
         servo.setPosition(servoEndPos); //using variables in BaseOpMode
 
-        while (opModeIsActive()) { //Wait for timer to end or for stop button to be pressed
+        // Wait for timer to end or for stop button to be pressed
+        while (opModeIsActive()) {
             idle();
         }
     }
@@ -126,7 +127,8 @@ In the diagram at the top of the page, there are other abstract classes besides 
             }
             servo.setPosition(servoEndPos);
 
-            while (opModeIsActive()) { //Wait for timer to end or for stop button to be pressed
+            // Wait for timer to end or for stop button to be pressed
+            while (opModeIsActive()) {
                 idle();
             }
         }
@@ -199,7 +201,8 @@ public abstract class SomeAutonomous extends BaseOpMode {
             moveServo();
         }
 
-        while (opModeIsActive()) { //Wait for timer to end or for stop button to be pressed
+        // Wait for timer to end or for stop button to be pressed
+        while (opModeIsActive()) {
             idle();
         }
     }
