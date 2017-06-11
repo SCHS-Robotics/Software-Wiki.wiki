@@ -154,7 +154,7 @@ In the diagram at the top of the page, there are other abstract classes besides 
     }
     ```
 
-**That's it! Those are all the main parts of EONS TO COME. Keep in mind that the examples used here are just examples. Get creative with what you know about inheritance and abstract classes to organize your code intuitively.**
+**That's it! Those are all the main parts of EONS TO COME, Eight O Nine Seven's Trademarked Original Code Organization Method for Efficiency. Keep in mind that the examples used here are just examples. Get creative with what you know about inheritance and abstract classes to organize your code intuitively.**
 
 ### Other Useful Stuff
 
