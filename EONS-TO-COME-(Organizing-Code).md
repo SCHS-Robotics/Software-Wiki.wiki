@@ -178,7 +178,7 @@ When you have an instance of a class, no matter the context, and you call a meth
 
 Why bring this up? Because you might want to override variables in certain cases, such as an integer for the number of times to move a servo, or simply a string which says the alliance color. The way to do this is simply to use methods with a return value.
 
-Overall, using inheritance and simple methods is a great way to make many slightly different versions for an autonomous program. Below is an example with an abstract SomeAutonomous class and its subclasses, focusing on the red alliance (the blue alliance will be identical with the exception of the direction indicated in the ```turnTowardsAdjacentWall()``` method):
+Overall, using inheritance and simple methods is a great way to make many slightly different versions for an autonomous program. Below is an example with an abstract SomeAutonomous class and its subclasses, focusing on the red alliance (the blue alliance will be very similar):
 ```Java
 public abstract class SomeAutonomous extends BaseOpMode {
     @Override
