@@ -107,7 +107,7 @@ In the diagram at the top of the page, there are other abstract classes besides 
     ```Java
     public abstract void turnTowardsAdjacentWall(double speed);
     ```
-Add more abstract methods as needed.
+Add more abstract methods as needed. 
 4. The body of the method is missing, but don't worry, we'll get to that.
  
 Future topics: Basic Encoders (speed vs power, max rpm, zero power behavior), OpenCV, Buttons and SharedPreferences
