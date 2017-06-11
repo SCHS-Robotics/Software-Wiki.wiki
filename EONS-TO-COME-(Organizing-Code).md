@@ -174,6 +174,10 @@ Some terminology was left out of this to avoid tangents, but this is kind of of 
 ### More on Inheritance - Variables
 By now you have some idea about the keyword "Override" preceded by an "@". ```@Override``` does not actually do anything, but signifies that a method is defining a different functionality from one with the same declaration in its superclass (like when you override ```runOpMode()```).
 
-When you have an instance of a class, no matter the context, and you call a method that is overridden in that class, the new version of the method will always be used, rather than the version in the superclass. The same thing cannot be done with variables.
+When you have an instance of a class, no matter the context, and you call a method that is overridden in that class, the new version of the method will always be used, rather than the version in the superclass. The same thing cannot be done with variables. Method and variable inheritance is pretty complex and nuanced, but the gist of it is that you cannot "override" variables like you can with methods.
+
+Why bring this up? Because you might want to override variables in certain cases, such as an integer for the number of times to move a servo, or simply a string which says the alliance color. The way to do this is simply to use methods with a return value.
+
+Overall, using inheritance and simple methods is a great way to make many slightly different versions for an autonomous program. Below is an example with an abstract SomeAutonomous class and its subclasses, focusing on the red alliance (the blue alliance will be nearly identical with the exception of the ```turnTowardsAdjacentWall()``` method):
  
 Future topics: Basic Encoders (speed vs power, max rpm, zero power behavior), OpenCV, Buttons and SharedPreferences
