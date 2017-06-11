@@ -133,6 +133,14 @@ In the diagram at the top of the page, there are other abstract classes besides 
         public abstract void turnTowardsAdjacentWall(double speed, double degrees);
     }
     ```
- 
+5. Finally, here's how to easily make the OpModes for the red and blue autonomous programs. They will be regular (not abstract) classes, meaning they must define the body for any abstract methods they inherit. In this case, they each define the functionality for ```turnTowardsAdjacentWall()```. It's pretty simple:
+    ```Java
+    public class SomeRedAutonomous extends SomeAutonomous {
+    }
+    ```
+    ```Java
+    public class SomeBlueAutonomous extends SomeAutonomous {
+    }
+    ```
  
 Future topics: Basic Encoders (speed vs power, max rpm, zero power behavior), OpenCV, Buttons and SharedPreferences
