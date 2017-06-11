@@ -178,6 +178,65 @@ When you have an instance of a class, no matter the context, and you call a meth
 
 Why bring this up? Because you might want to override variables in certain cases, such as an integer for the number of times to move a servo, or simply a string which says the alliance color. The way to do this is simply to use methods with a return value.
 
-Overall, using inheritance and simple abstract methods is a great way to make many slightly different versions for an autonomous program. Below is an example with an abstract SomeAutonomous class and its subclasses, focusing on the red alliance (the blue alliance will be identical with the exception of the direction indicated in the ```turnTowardsAdjacentWall()``` method):
+Overall, using inheritance and simple methods is a great way to make many slightly different versions for an autonomous program. Below is an example with an abstract SomeAutonomous class and its subclasses, focusing on the red alliance (the blue alliance will be identical with the exception of the direction indicated in the ```turnTowardsAdjacentWall()``` method):
+```Java
+public abstract class SomeAutonomous extends BaseOpMode {
+    @Override
+    public void runOpMode() throws InterruptedException {
+        allInit(); //Initialize hardware
+
+        telemetry.addData("Running Program", allianceColor());
+        telemetry.update();
+
+        waitForStart();
+            
+        //Turn 45 degrees, go forward until range sensor sees a wall, move a servo
+        turnTowardsAdjacentWall(1.0, 45);
+        while(rangeSensor.rawUltrasonic() > 30 && opModeIsActive()) {
+            goForward(1.0);
+        }
+        for (int i = 0; i < numServoMovements(); i++) {
+            moveServo(); //Pretend this method exists
+        }
+
+        while (opModeIsActive()) {
+            idle();
+        }
+    }
+
+    public abstract void turnTowardsAdjacentWall(double speed, double degrees);
+
+    public abstract String allianceColor();
+
+    public int numServoMovements() {
+        return 1;
+    }
+}
+```
+```Java
+@Autonomous(name = "Some Red Autonomous", group = "OpMode")
+public class SomeRedAutonomous extends SomeAutonomous {
+    //This class inherits numServoMovements(), so it will return 1 for this class.
+    @Override
+    public String allianceColor() {
+        return "Red";
+    }
+
+    @Override
+    public void turnTowardsAdjacentWall(double speed, double degrees) {
+        turnLeft(double speed, double degrees);// Left for the red alliance
+    }
+}
+```
+```Java
+@Autonomous(name = "Some Red Autonomous with extra servo movement", group = "OpMode")
+public class SomeRedAutonomousWithExtraServo extends SomeRedAutonomous {
+    //Notice how this class extends SomeRedAutonomous, so it inherits its definition of turnTowardsAdjacentWall() and allianceColor()
+    @Override
+    public void numServoMovements() {
+        return 3;
+    }
+}
+```
  
 Future topics: Basic Encoders (speed vs power, max rpm, zero power behavior), OpenCV, Buttons and SharedPreferences
