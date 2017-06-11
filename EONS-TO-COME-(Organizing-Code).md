@@ -84,7 +84,7 @@ public class SomeClass extends BaseOpMode {
         waitForStart();
 
         // Go forward for 1 second and move a servo
-        goForward(1); //method in BaseOpMode
+        goForward(1.0); //method in BaseOpMode
         sleep(1000);
         servo.setPosition(servoEndPos); //using variables in BaseOpMode
 
@@ -106,7 +106,7 @@ In the diagram at the top of the page, there are other abstract classes besides 
 3. Now you're ready for abstract methods. These are methods that can only be in abstract classes, which declare a name and parameters but no functionality. They are simply placeholders. In this case, they will be methods that dictate a direction specific to each alliance:
     ```Java
     public abstract class SomeAutonomous extends BaseOpMode {
-        public abstract void turnTowardsAdjacentWall(double speed);
+        public abstract void turnTowardsAdjacentWall(double speed, double degrees);
         // Add more abstract methods as needed.
     }
     ```
