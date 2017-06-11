@@ -137,11 +137,19 @@ In the diagram at the top of the page, there are other abstract classes besides 
     ```Java
     @Autonomous(name = "Some Red Autonomous", group = "OpMode")
     public class SomeRedAutonomous extends SomeAutonomous {
+        @Override
+        public void turnTowardsAdjacentWall(double speed, double degrees) {
+            turnLeft(double speed, double degrees);// Left for the red alliance
+        }
     }
     ```
     ```Java
     @Autonomous(name = "Some Blue Autonomous", group = "OpMode")
     public class SomeBlueAutonomous extends SomeAutonomous {
+        @Override
+        public void turnTowardsAdjacentWall(double speed, double degrees) {
+            turnRight(double speed, double degrees);// Right for the blue alliance
+        }
     }
     ```
  
