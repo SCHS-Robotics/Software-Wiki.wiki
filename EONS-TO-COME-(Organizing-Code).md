@@ -196,7 +196,7 @@ public abstract class SomeAutonomous extends BaseOpMode {
             goForward(1.0);
         }
         for (int i = 0; i < numServoMovements(); i++) {
-            moveServo(); //Pretend this method exists
+            moveServo();
         }
 
         while (opModeIsActive()) {
@@ -210,6 +210,10 @@ public abstract class SomeAutonomous extends BaseOpMode {
 
     public int numServoMovements() {
         return 1;
+    }
+
+    public void moveServo() {
+        //Code for moving servo goes here
     }
 }
 ```
