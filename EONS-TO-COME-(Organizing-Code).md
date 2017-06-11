@@ -172,6 +172,6 @@ Some terminology was left out of this to avoid tangents, but this is kind of of 
     new SomeAbstractClass()
     ```
 ### More on Inheritance - Variables
-By now you have some idea about the keyword "Override" preceded by an "@". ```@Override``` does not actually do anything, but signifies that a method is defining a different functionality from one with the same declaration in its superclass. Whenever 
+By now you have some idea about the keyword "Override" preceded by an "@". ```@Override``` does not actually do anything, but signifies that a method is defining a different functionality from one with the same declaration in its superclass (like when you override ```runOpMode()```). Whenever...
  
 Future topics: Basic Encoders (speed vs power, max rpm, zero power behavior), OpenCV, Buttons and SharedPreferences
