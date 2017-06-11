@@ -165,7 +165,7 @@ Some terminology was left out of this to avoid tangents, but this is kind of of 
     ```
 - When you make a new Java Object of the type SomeClass, the Object is an **instance of** SomeClass. Whenever you run SomeOpMode, the FTC app is creating an **instance of** SomeOpMode. In other words, the following code is executed at some point:
     ```Java
-    new SomeOpMode();
+    new SomeOpMode()
     ```
 - Any class that is not **abstract** is known as **concrete**. You can only create an **instance of** a concrete class. It impossible to create an **instance of** an abstract class.
 
