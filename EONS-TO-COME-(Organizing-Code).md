@@ -152,5 +152,6 @@ In the diagram at the top of the page, there are other abstract classes besides 
         }
     }
     ```
+**That's it! Those are all the main parts of EONS TO COME. Keep in mind that the examples used here are just examples. Get creative with what you know about inheritance and abstract classes to organize your code intuitively.**
  
 Future topics: Basic Encoders (speed vs power, max rpm, zero power behavior), OpenCV, Buttons and SharedPreferences
