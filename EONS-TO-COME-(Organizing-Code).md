@@ -135,10 +135,12 @@ In the diagram at the top of the page, there are other abstract classes besides 
     ```
 5. Finally, here's how to easily make the OpModes for the red and blue autonomous programs. They will be regular (not abstract) classes, meaning they must define the body for any abstract methods they inherit. In this case, they each define the functionality for ```turnTowardsAdjacentWall()```. It's pretty simple:
     ```Java
+    @Autonomous(name = "Some Red Autonomous", group = "OpMode")
     public class SomeRedAutonomous extends SomeAutonomous {
     }
     ```
     ```Java
+    @Autonomous(name = "Some Blue Autonomous", group = "OpMode")
     public class SomeBlueAutonomous extends SomeAutonomous {
     }
     ```
