@@ -105,9 +105,11 @@ In the diagram at the top of the page, there are other abstract classes besides 
 2. Now you have a hierarchy of abstract classes. BaseOpMode is the most broad. SomeAutonomous will be more specific, but still won't have enough information to run as an OpMode itself. The key part of this missing information is directions: game elements on the left in the red alliance will be on the right in the blue alliance.
 3. Now you're ready for abstract methods. These are methods that can only be in abstract classes, which declare a name and parameters but no functionality. They are simply placeholders. In this case, they will be methods that dictate a direction specific to each alliance:
     ```Java
-    public abstract void turnTowardsAdjacentWall(double speed);
+    public abstract class SomeAutonomous extends BaseOpMode {
+        public abstract void turnTowardsAdjacentWall(double speed);
+        // Add more abstract methods as needed.
+    }
     ```
-    Add more abstract methods as needed.
 4. The body of the method is missing, but don't worry, we'll get to that.
  
 Future topics: Basic Encoders (speed vs power, max rpm, zero power behavior), OpenCV, Buttons and SharedPreferences
