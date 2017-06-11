@@ -172,6 +172,7 @@ Some terminology was left out of this to avoid tangents, but this is kind of of 
     new SomeAbstractClass() // Compilation Error
     ```
 ### More on Inheritance - Variables
-By now you have some idea about the keyword "Override" preceded by an "@". ```@Override``` does not actually do anything, but signifies that a method is defining a different functionality from one with the same declaration in its superclass (like when you override ```runOpMode()```). Whenever...
+By now you have some idea about the keyword "Override" preceded by an "@". ```@Override``` does not actually do anything, but signifies that a method is defining a different functionality from one with the same declaration in its superclass (like when you override ```runOpMode()```).
+When you have an instance of a class, no matter the context, and you call a method that is overridden in that class, the new version of the method will always be used, rather than the version in the superclass. The same thing cannot be done with variables.
  
 Future topics: Basic Encoders (speed vs power, max rpm, zero power behavior), OpenCV, Buttons and SharedPreferences
