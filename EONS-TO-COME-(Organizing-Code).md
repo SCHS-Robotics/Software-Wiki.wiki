@@ -118,8 +118,12 @@ In the diagram at the top of the page, there are other abstract classes besides 
             allInit();
             waitForStart();
             
-            
+            //Turn 45 degrees, go forward until range sensor sees a wall, move a servo
             turnTowardsAdjacentWall(1.0, 45);
+            while(rangeSensor.rawUltrasonic() > 30 && opModeIsActive()) {
+                goForward(1.0);
+            }
+            servo.setPosition(servoEndPos);
 
             while (opModeIsActive()) {
                 idle();
@@ -127,7 +131,6 @@ In the diagram at the top of the page, there are other abstract classes besides 
         }
 
         public abstract void turnTowardsAdjacentWall(double speed, double degrees);
-        // Add more abstract methods as needed.
     }
     ```
  
