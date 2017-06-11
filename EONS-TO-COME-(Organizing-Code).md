@@ -158,7 +158,7 @@ In the diagram at the top of the page, there are other abstract classes besides 
 
 ## Other Useful Stuff
 ### More on Inheritance - Terminology
-Some terminology was left out of this to avoid tangents, but this is kind of of important. 
+Some terminology was left out of this to avoid tangents, but this is kind of of important:
 - You should know that when a class extends another class, the base class is called the **superclass** and the class that is extending it is called the **subclass**:
     ```Java
     public class Subclass extends Superclass
