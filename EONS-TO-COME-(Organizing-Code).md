@@ -158,9 +158,15 @@ In the diagram at the top of the page, there are other abstract classes besides 
 
 ## Other Useful Stuff
 ### More on Inheritance - Terminology
-Some terminology was left out of this to avoid tangents, but this is kind of of important. You should know that when a class extends another class, the base class is called the **superclass** and the class that is extending it is called the **subclass**:
+Some terminology was left out of this to avoid tangents, but this is kind of of important. 
+- You should know that when a class extends another class, the base class is called the **superclass** and the class that is extending it is called the **subclass**:
 ```Java
 public class Subclass extends Superclass
 ```
+- When you make a new Java Object of the type SomeClass, the Object is an **instance of** SomeClass. Whenever you run SomeOpMode, the FTC app is creating an **instance of** SomeOpMode.
+- Any class that is not **abstract** is known as **concrete**. You can only create an **instance of** a concrete class. It impossible to create an **instance of** an abstract class.
+
+### More on Inheritance - Variables
+By now you have some idea about the keyword "Override" preceded by an "@". ```@Override``` does not actually do anything, but signifies that a method is defining a different functionality from one with the same declaration in its superclass. Whenever 
  
 Future topics: Basic Encoders (speed vs power, max rpm, zero power behavior), OpenCV, Buttons and SharedPreferences
