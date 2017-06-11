@@ -115,7 +115,8 @@ In the diagram at the top of the page, there are other abstract classes besides 
     public abstract class SomeAutonomous extends BaseOpMode {
         @Override
         public void runOpMode() throws InterruptedException {
-            allInit();
+            allInit(); //Initialize hardware
+
             waitForStart();
             
             //Turn 45 degrees, go forward until range sensor sees a wall, move a servo
