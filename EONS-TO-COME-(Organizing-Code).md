@@ -216,7 +216,7 @@ public abstract class SomeAutonomous extends BaseOpMode {
 ```Java
 @Autonomous(name = "Some Red Autonomous", group = "OpMode")
 public class SomeRedAutonomous extends SomeAutonomous {
-    //This class inherits numServoMovements(), so it will return 1 for this class.
+    //This class inherits numServoMovements() from its superclass, so it will return 1 for this OpMode.
     @Override
     public String allianceColor() {
         return "Red";
