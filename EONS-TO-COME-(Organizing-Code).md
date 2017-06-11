@@ -169,7 +169,7 @@ Some terminology was left out of this to avoid tangents, but this is kind of of 
     ```
 - Any class that is not **abstract** is known as **concrete**. You can only create an **instance of** a concrete class. It impossible to create an **instance of** an abstract class, so the following code will not compile:
     ```Java
-    new SomeAbstractClass()
+    new SomeAbstractClass() // Compilation Error
     ```
 ### More on Inheritance - Variables
 By now you have some idea about the keyword "Override" preceded by an "@". ```@Override``` does not actually do anything, but signifies that a method is defining a different functionality from one with the same declaration in its superclass (like when you override ```runOpMode()```). Whenever...
