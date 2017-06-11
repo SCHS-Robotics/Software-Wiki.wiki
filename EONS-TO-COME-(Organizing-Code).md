@@ -110,6 +110,26 @@ In the diagram at the top of the page, there are other abstract classes besides 
         // Add more abstract methods as needed.
     }
     ```
-4. The body of the method is missing, but don't worry, we'll get to that.
+4. Using abstract methods is easy. You can write all of your autonomous logic in one place (in the ```runOpMode()``` method):
+    ```Java
+    public abstract class SomeAutonomous extends BaseOpMode {
+        @Override
+        public void runOpMode() throws InterruptedException {
+            allInit();
+            waitForStart();
+            
+            
+            turnTowardsAdjacentWall(1.0, 45);
+
+            while (opModeIsActive()) {
+                idle();
+            }
+        }
+
+        public abstract void turnTowardsAdjacentWall(double speed, double degrees);
+        // Add more abstract methods as needed.
+    }
+    ```
+ 
  
 Future topics: Basic Encoders (speed vs power, max rpm, zero power behavior), OpenCV, Buttons and SharedPreferences
