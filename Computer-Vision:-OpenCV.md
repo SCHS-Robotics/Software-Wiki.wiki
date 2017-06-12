@@ -43,7 +43,7 @@ You may follow the directions below to use the OpenCV library by itself:
 
 5. Time to set up OpenCV stuff.
 
-    a. Add the following imports:
+    a. Add the following imports at the top of the class:
     ```Java
     import org.opencv.android.BaseLoaderCallback;
     import org.opencv.android.JavaCameraView;
