@@ -34,5 +34,9 @@ You may follow the directions below to use the OpenCV library by itself:
         opencv:show_fps="true" />
     ```
         
-4. OpenCV has a weird quirk that messes everything up: it only works correctly in landscape orientation.
+4. Edit FtcRobotControllerActivity (FtcRobotController > java > org.firstinspires.ftc.robotcontroller > internal)
+
+5. OpenCV has a weird quirk that messes everything up: It only works correctly in landscape orientation. Therefore it's best if you force the screen in landscape mode. Find the ```onCreate``` method in FtcRobotControllerActivity and add the following line somewhere in that method:
+   ```setRequestedOrientation(ActivityInfo.SCREEN_ORIENTATION_LANDSCAPE);```
+
 5. Edit FtcRobotControllerActivity (FtcRobotController > java > org.firstinspires.ftc.robotcontroller > internal)
