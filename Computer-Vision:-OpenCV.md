@@ -97,3 +97,13 @@ You may follow the directions below to use the OpenCV library by itself:
     if (mOpenCvCameraView != null)
         mOpenCvCameraView.disableView();
     ```
+5. Add the following code to FtcRobotControllerActivity, which will allow for displaying and hiding the camera view from an OpMode:
+    ```Java
+    public final static Handler turnOnCameraView = new Handler() {
+        @Override
+        public void handleMessage(Message msg) {
+            mOpenCvCameraView.setVisibility(View.VISIBLE);
+            textDataLog.setVisibility(View.GONE);
+        }
+    };
+    ```
