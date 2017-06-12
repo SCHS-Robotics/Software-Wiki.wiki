@@ -41,7 +41,7 @@ You may follow the directions below to use the OpenCV library by itself:
     setRequestedOrientation(ActivityInfo.SCREEN_ORIENTATION_LANDSCAPE);
     ```
 
-5. Time to set up OpenCV stuff.
+5. Time to set up random OpenCV stuff.
 
     a. Add the following imports at the top of the class:
     ```Java
@@ -81,7 +81,7 @@ You may follow the directions below to use the OpenCV library by itself:
     mOpenCvCameraView = (JavaCameraView) findViewById(R.id.cameraView);
     ```
 
-    e. Add this code to the end of the ```onResume()``` method:
+    e. Add the following code to the end of the ```onResume()``` method:
     ```Java
     if (!OpenCVLoader.initDebug()) {
         Log.d(TAG, "Internal OpenCV library not found. Using OpenCV Manager for initialization");
@@ -92,7 +92,7 @@ You may follow the directions below to use the OpenCV library by itself:
     }
     ```
 
-    f. Add this code to the end of the ```onPause()``` method as well as the ```onDestroy()``` method:
+    f. Add the following code to the end of the ```onPause()``` method as well as the ```onDestroy()``` method:
     ```Java
     if (mOpenCvCameraView != null)
         mOpenCvCameraView.disableView();
