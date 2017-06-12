@@ -4,7 +4,15 @@ You may follow the directions below to use the OpenCV library by itself:
 1. Go to [opencv.org](http://opencv.org), click on Releases, and click on Android Pack. Download.
 2. Open the Android SDK Manager in Android Studio (Preferences > Appearance & Behavior > System Settings > Android SDK). Click on SDK Tools and download the NDK.
 3. Add the OpenCV library to the FTC Robot Controller. The following is derived from [this answer on Stack Overflow](https://stackoverflow.com/a/27421494).
-    a. 
+
+    a. Import OpenCV to Android Studio, From File -> New -> Import Module, choose OpenCV-android-sdk/sdk/java folder in the unzipped opencv archive.
+
+    b. Update build.gradle under imported OpenCV module to update 4 fields to match your project build.gradle: compileSdkVersion, buildToolsVersion, minSdkVersion, and targetSdkVersion.
+
+    c. Right click on FtcRobotController > Open Module Settings, and select the Dependencies tab. Click + icon at bottom, choose Module Dependency and select the imported OpenCV module. Repeat for TeamCode.
+
+    d. Copy libs folder under OpenCV-android-sdk/sdk/native and paste under FtcRobotController. Rename the libs folder to "jniLibs". Repeat for TeamCode.
+
 4. Go to FtcRobotController > res > layout > activity_ftc_controller.xml. This file codes the UI elements for the main part of the app. It might be useful to learn some things about Android XML files first.
 
     a. After the line that says ```xmlns:tools```, add the following line:
