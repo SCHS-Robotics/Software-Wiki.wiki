@@ -18,7 +18,9 @@ You may follow the directions below to use the OpenCV library by itself:
 4. Go to FtcRobotController > res > layout > activity_ftc_controller.xml. This file codes the UI elements for the main part of the app. It might be useful to learn some things about Android XML files first.
 
     a. After the line that says ```xmlns:tools```, add the following line:
-        ```xmlns:opencv="http://schemas.android.com/apk/res-auto"```
+    ```
+    xmlns:opencv="http://schemas.android.com/apk/res-auto"
+    ```
 
     b. Change the ```LinearLayout``` at the top to a ```FrameLayout```
 
