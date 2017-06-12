@@ -51,4 +51,5 @@ You may follow the directions below to use the OpenCV library by itself:
     import org.opencv.android.OpenCVLoader;
     ````
 
-    b. Make a variable for the camera view: ```public static JavaCameraView mOpenCvCameraView;```
+    b. Make a variable for the camera view: 
+    ```public static JavaCameraView mOpenCvCameraView;```
