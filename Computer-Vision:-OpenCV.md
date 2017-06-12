@@ -92,7 +92,7 @@ You may follow the directions below to use the OpenCV library by itself:
     }
     ```
 
-    f. Add this code to the end of the ```onPause()``` method as well as ```onDestroy()```:
+    f. Add this code to the end of the ```onPause()``` method and also the ```onDestroy()``` method:
     ```Java
     if (mOpenCvCameraView != null)
         mOpenCvCameraView.disableView();
