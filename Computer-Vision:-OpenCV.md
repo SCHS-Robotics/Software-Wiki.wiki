@@ -1,4 +1,4 @@
-One Option is to use [FTCVision](https://github.com/lasarobotics/FTCVision). The only problem is that it has not been updated in a while, and we here at SCHS do not have any experience using it.
+One option for OpenCV is to use [FTCVision](https://github.com/lasarobotics/FTCVision). The only problem is that it has not been updated in a while, and we here at SCHS do not have any experience using it.
 
 You may follow the directions below to use the OpenCV library by itself:
 1. Go to [opencv.org](http://opencv.org), click on Releases, and click on Android Pack. Download.
