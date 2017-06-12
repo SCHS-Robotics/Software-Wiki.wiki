@@ -14,6 +14,7 @@ You may follow the directions below to use the OpenCV library by itself:
         android:layout_width="match_parent"
         android:layout_height="match_parent">
     ```
+    c. Scroll to the bottom. Just before the last line, add ```</FrameLayout>```.
         
 4. OpenCV has a weird quirk that messes everything up: it only works correctly in landscape orientation.
 5. Edit FtcRobotControllerActivity (FtcRobotController > java > org.firstinspires.ftc.robotcontroller > internal)
