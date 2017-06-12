@@ -164,3 +164,5 @@ public class SomeOpMode extends LinearOpMode implements CameraBridgeViewBase.CvC
     }
 }
 ```
+
+8. Go back to the "OpenCV-android-sdk" folder you downloaded and look at the samples. Depending on your needs, it might be a good idea to build off of the "color-blob-detection" program.
