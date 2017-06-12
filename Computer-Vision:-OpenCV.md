@@ -8,13 +8,26 @@ You may follow the directions below to use the OpenCV library by itself:
     a. After the line that says ```xmlns:tools```, add the following line:
         ```xmlns:opencv="http://schemas.android.com/apk/res-auto"```
 
-    b. After the first chunk of code, which ends with a ">", add the following:
+    b. Change the ```LinearLayout``` at the top to a ```FrameLayout```
+    c. Define a new ```LinearLayout``` below the first chunk of code:
     ```
-    <FrameLayout
+    <LinearLayout
         android:layout_width="match_parent"
-        android:layout_height="match_parent">
+        android:layout_height="match_parent"
+        android:focusable="true"
+        android:orientation="vertical">
     ```
-    c. Scroll to the bottom. Just before the last line, add ```</FrameLayout>```.
+    c. Scroll to the bottom. Just before the last line (which should read ```</FrameLayout>```), add ```</LinearLayout>```.
+    d. In a new line after the ```</LinearLayout>``` and before the ```</FrameLayout>``` make an OpenCV JavaCameraView:
+    ```
+    <org.opencv.android.JavaCameraView
+        android:id="@+id/cameraView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone"
+        opencv:camera_id="any"
+        opencv:show_fps="true" />
+    ```
         
 4. OpenCV has a weird quirk that messes everything up: it only works correctly in landscape orientation.
 5. Edit FtcRobotControllerActivity (FtcRobotController > java > org.firstinspires.ftc.robotcontroller > internal)
