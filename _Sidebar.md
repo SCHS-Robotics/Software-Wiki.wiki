@@ -21,3 +21,5 @@
   * [Telemetry](/SCHS-Robotics/Software-Wiki/wiki/OpMode-Basics#telemetry)
 
 [EONS TO COME (Organizing Code)](/SCHS-Robotics/Software-Wiki/wiki/EONS-TO-COME-(Organizing-Code))
+
+[Computer Vision: OpenCV](/SCHS-Robotics/Software-Wiki/wiki/Computer-Vision:-OpenCV)
