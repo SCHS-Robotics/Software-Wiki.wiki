@@ -52,4 +52,6 @@ You may follow the directions below to use the OpenCV library by itself:
     ````
 
     b. Make a variable for the camera view: 
-    ```public static JavaCameraView mOpenCvCameraView;```
+    ```Java
+    public static JavaCameraView mOpenCvCameraView;
+    ```
