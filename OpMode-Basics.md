@@ -27,7 +27,6 @@ A Linear OpMode has many differences from a standard OpMode, but they are all ad
 ### Code Basics
 * The `runOpMode()` method is where all your code goes. Code that comes before `waitForStart()` is equivalent to the `init()` method in a regular OpMode. Anything that comes after is like the `loop()` method, only you have to write your own loops, which brings us to...
 * While loops. Use them for any purpose. You don't even have to keep the one in the template. BUT, you have to always call `opModeIsActive()`. So `while(someCondition)` would become `while(someCondition && opModeIsActive())`. Not doing this will cause your program to get stuck when the stop button is pressed.
-  * Also, despite what the comments tell you, it seems you are NEVER required to call `idle()`. Or at the very least, omitting it does not result in any ill consequences.
 * The `sleep()` method. Use it to wait for a specified time in milliseconds. It should automatically be interrupted when the program is stopped, so don't worry about it getting stuck.
   * If you use the `sleep()` method in another method, it will cause a compilation error. All you have to do in this case is add `throws InterruptedException` after your method declaration, just like you see with `public void runOpMode() throws InterruptedException`.
 
