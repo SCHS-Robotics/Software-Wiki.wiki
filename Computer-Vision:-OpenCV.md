@@ -51,7 +51,27 @@ You may follow the directions below to use the OpenCV library by itself:
     import org.opencv.android.OpenCVLoader;
     ````
 
-    b. Make a variable for the camera view: 
+    b. Make a variable for the camera view near the top of the class: 
     ```Java
     public static JavaCameraView mOpenCvCameraView;
+    ```
+
+    c. Add the following code:
+    ```Java
+    private BaseLoaderCallback mLoaderCallback = new BaseLoaderCallback(this) {
+        @Override
+        public void onManagerConnected(int status) {
+            switch (status) {
+                case LoaderCallbackInterface.SUCCESS: {
+                    Log.i(TAG, "OpenCV loaded successfully");
+                    mOpenCvCameraView.enableView();
+                }
+                break;
+                default: {
+                    super.onManagerConnected(status);
+                }
+                break;
+            }
+        }
+    };
     ```
