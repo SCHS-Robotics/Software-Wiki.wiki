@@ -103,7 +103,13 @@ You may follow the directions below to use the OpenCV library by itself:
         @Override
         public void handleMessage(Message msg) {
             mOpenCvCameraView.setVisibility(View.VISIBLE);
-            textDataLog.setVisibility(View.GONE);
+        }
+    };
+
+    public final static Handler turnOffCameraView = new Handler() {
+        @Override
+        public void handleMessage(Message msg) {
+            mOpenCvCameraView.setVisibility(View.GONE);
         }
     };
     ```
