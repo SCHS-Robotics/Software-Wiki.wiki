@@ -113,3 +113,4 @@ You may follow the directions below to use the OpenCV library by itself:
         }
     };
     ```
+6. It's finally OpMode time! The following two methods will be used whenever you use OpenCV in an OpMode, so put them somewhere accessible, preferably in BaseOpMode, if you are familiar with [EONS TO COME (Organizing Code)](/SCHS-Robotics/Software-Wiki/wiki/EONS-TO-COME-(Organizing-Code)):
