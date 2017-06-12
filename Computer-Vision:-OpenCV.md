@@ -9,6 +9,7 @@ You may follow the directions below to use the OpenCV library by itself:
         ```xmlns:opencv="http://schemas.android.com/apk/res-auto"```
 
     b. Change the ```LinearLayout``` at the top to a ```FrameLayout```
+
     c. Define a new ```LinearLayout``` below the first chunk of code:
     ```
     <LinearLayout
@@ -17,8 +18,10 @@ You may follow the directions below to use the OpenCV library by itself:
         android:focusable="true"
         android:orientation="vertical">
     ```
-    c. Scroll to the bottom. Just before the last line (which should read ```</FrameLayout>```), add ```</LinearLayout>```.
-    d. In a new line after the ```</LinearLayout>``` and before the ```</FrameLayout>``` make an OpenCV JavaCameraView:
+
+    d. Scroll to the bottom. Just before the last line (which should read ```</FrameLayout>```), add ```</LinearLayout>```.
+
+    e. In a new line after the ```</LinearLayout>``` and before the ```</FrameLayout>``` make an OpenCV JavaCameraView:
     ```
     <org.opencv.android.JavaCameraView
         android:id="@+id/cameraView"
