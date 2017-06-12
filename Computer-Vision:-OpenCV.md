@@ -6,6 +6,12 @@ You may follow the directions below to use the OpenCV library by itself:
 3. Go to FtcRobotController > res > layout > activity_ftc_controller.xml. This file codes the UI elements for the main part of the app.  
     a. After the line that says ```xmlns:tools```, add the following line:
         ```xmlns:opencv="http://schemas.android.com/apk/res-auto"```
+    b. After the first chunk of code, which ends with a ">", add the following:
+    ```
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+    ```
         
 4. OpenCV has a weird quirk that messes everything up: it only works correctly in landscape orientation.
 5. Edit FtcRobotControllerActivity (FtcRobotController > java > org.firstinspires.ftc.robotcontroller > internal)
