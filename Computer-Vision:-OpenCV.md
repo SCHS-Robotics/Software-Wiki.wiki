@@ -160,6 +160,7 @@ public class SomeOpMode extends LinearOpMode implements CameraBridgeViewBase.CvC
 
     @Override
     public Mat onCameraFrame(CameraBridgeViewBase.CvCameraViewFrame inputFrame) {
+        // This is where the magic will happen. inputFrame has all the data for each camera frame.
         return inputFrame.rgba();
     }
 }
