@@ -128,3 +128,39 @@ You may follow the directions below to use the OpenCV library by itself:
         FtcRobotControllerActivity.mOpenCvCameraView.disableView();
     }
     ```
+7. Here is an example OpMode that uses OpenCV, but does nothing with it:
+```Java
+@TeleOp(name="Some Linear OpMode", group="OpMode")
+public class SomeOpMode extends LinearOpMode implements CameraBridgeViewBase.CvCameraViewListener2{
+
+    @Override
+    public void runOpMode() {
+        // Initialize hardware code goes here
+
+        waitForStart();
+
+        startOpenCV(this);
+
+        while (opModeIsActive()) {
+            // Do stuff
+        }
+
+        stopOpenCV();
+    }
+
+    @Override
+    public void onCameraViewStarted(int width, int height) {
+
+    }
+
+    @Override
+    public void onCameraViewStopped() {
+
+    }
+
+    @Override
+    public Mat onCameraFrame(CameraBridgeViewBase.CvCameraViewFrame inputFrame) {
+        return null;
+    }
+}
+```
