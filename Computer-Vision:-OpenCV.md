@@ -2,8 +2,9 @@ One option for OpenCV is to use [FTCVision](https://github.com/lasarobotics/FTCV
 
 You may follow the directions below to use the OpenCV library by itself:
 1. Go to [opencv.org](http://opencv.org), click on Releases, and click on Android Pack. Download.
-2. Follow [these directions](https://stackoverflow.com/a/27421494) to add OpenCV to the FTC Robot Controller. Perform steps 4 and 5 on both the FtcRobotController and TeamCode modules. Don't worry about the notes that come after step 6.
-3. Go to FtcRobotController > res > layout > activity_ftc_controller.xml. This file codes the UI elements for the main part of the app. It might be useful to learn some things about Android XML files first.
+2. Open the Android SDK Manager (Preferences > Appearance & Behavior > System Settings > Android SDK). Click on SDK Tools and download the NDK.
+3. Follow [these directions](https://stackoverflow.com/a/27421494) to add OpenCV to the FTC Robot Controller. Perform steps 4 and 5 on both the FtcRobotController and TeamCode modules. Don't worry about the notes that come after step 6.
+4. Go to FtcRobotController > res > layout > activity_ftc_controller.xml. This file codes the UI elements for the main part of the app. It might be useful to learn some things about Android XML files first.
 
     a. After the line that says ```xmlns:tools```, add the following line:
         ```xmlns:opencv="http://schemas.android.com/apk/res-auto"```
@@ -34,14 +35,14 @@ You may follow the directions below to use the OpenCV library by itself:
         opencv:show_fps="true" />
     ```
         
-4. Edit FtcRobotControllerActivity (FtcRobotController > java > org.firstinspires.ftc.robotcontroller > internal)
+5. Edit FtcRobotControllerActivity (FtcRobotController > java > org.firstinspires.ftc.robotcontroller > internal)
 
-5. OpenCV has a weird quirk that messes everything up: It only works correctly in landscape orientation. Therefore it's best if you force the screen in landscape mode. Find the ```onCreate()``` method in FtcRobotControllerActivity and add the following line somewhere in that method:
+6. OpenCV has a weird quirk that messes everything up: It only works correctly in landscape orientation. Therefore it's best if you force the screen in landscape mode. Find the ```onCreate()``` method in FtcRobotControllerActivity and add the following line somewhere in that method:
     ```
     setRequestedOrientation(ActivityInfo.SCREEN_ORIENTATION_LANDSCAPE);
     ```
 
-5. Time to set up random OpenCV stuff.
+7. Time to set up random OpenCV stuff.
 
     a. Add the following imports at the top of the class:
     ```Java
@@ -97,7 +98,7 @@ You may follow the directions below to use the OpenCV library by itself:
     if (mOpenCvCameraView != null)
         mOpenCvCameraView.disableView();
     ```
-5. Add the following code to FtcRobotControllerActivity, which will allow for displaying and hiding the camera view from an OpMode:
+8. Add the following code to FtcRobotControllerActivity, which will allow for displaying and hiding the camera view from an OpMode:
     ```Java
     public final static Handler turnOnCameraView = new Handler() {
         @Override
@@ -113,7 +114,7 @@ You may follow the directions below to use the OpenCV library by itself:
         }
     };
     ```
-6. It's finally OpMode time! The following two methods will be used whenever you use OpenCV in an OpMode, so put them somewhere accessible, preferably in BaseOpMode, if you are familiar with [EONS TO COME (Organizing Code)](/SCHS-Robotics/Software-Wiki/wiki/EONS-TO-COME-(Organizing-Code)):
+9. It's finally OpMode time! The following two methods will be used whenever you use OpenCV in an OpMode, so put them somewhere accessible, preferably in BaseOpMode, if you are familiar with [EONS TO COME (Organizing Code)](/SCHS-Robotics/Software-Wiki/wiki/EONS-TO-COME-(Organizing-Code)):
     ```Java
     public void startOpenCV(CameraBridgeViewBase.CvCameraViewListener2 cameraViewListener) {
         if (FtcRobotControllerActivity.mOpenCvCameraView.isEnabled())
@@ -128,7 +129,7 @@ You may follow the directions below to use the OpenCV library by itself:
         FtcRobotControllerActivity.mOpenCvCameraView.disableView();
     }
     ```
-7. Here is an example OpMode that uses OpenCV, but does nothing with it:
+10. Here is an example OpMode that uses OpenCV, but does nothing with it:
 ```Java
 @TeleOp(name="Some Linear OpMode", group="OpMode")
 public class SomeOpMode extends LinearOpMode implements CameraBridgeViewBase.CvCameraViewListener2{
@@ -166,4 +167,4 @@ public class SomeOpMode extends LinearOpMode implements CameraBridgeViewBase.CvC
 }
 ```
 
-8. Go back to the "OpenCV-android-sdk" folder you downloaded and look at the samples. Depending on your needs, it might be a good idea to build off of the "color-blob-detection" program.
+11. Go back to the "OpenCV-android-sdk" folder you downloaded and look at the samples. Depending on your needs, it might be a good idea to build off of the "color-blob-detection" program.
