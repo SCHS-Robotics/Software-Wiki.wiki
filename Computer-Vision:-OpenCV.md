@@ -81,7 +81,7 @@ You may follow the directions below to use the OpenCV library by itself:
     mOpenCvCameraView = (JavaCameraView) findViewById(R.id.cameraView);
     ```
 
-    e. Add this code to the end of the onResume() method:
+    e. Add this code to the end of the ```onResume()``` method:
     ```Java
         if (!OpenCVLoader.initDebug()) {
             Log.d(TAG, "Internal OpenCV library not found. Using OpenCV Manager for initialization");
