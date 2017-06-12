@@ -41,4 +41,12 @@ You may follow the directions below to use the OpenCV library by itself:
     setRequestedOrientation(ActivityInfo.SCREEN_ORIENTATION_LANDSCAPE);
     ```
 
-5. Edit FtcRobotControllerActivity (FtcRobotController > java > org.firstinspires.ftc.robotcontroller > internal)
+5. Time to set up OpenCV stuff.
+
+    a. Add the following imports:
+    ```Java
+    import org.opencv.android.BaseLoaderCallback;
+    import org.opencv.android.JavaCameraView;
+    import org.opencv.android.LoaderCallbackInterface;
+    import org.opencv.android.OpenCVLoader;
+    ````
