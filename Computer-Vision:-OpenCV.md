@@ -11,7 +11,9 @@ You may follow the directions below to use the OpenCV library by itself:
 
     c. Right click on FtcRobotController > Open Module Settings, and select the Dependencies tab. Click + icon at bottom, choose Module Dependency and select the imported OpenCV module. Repeat for TeamCode.
 
-    d. Copy libs folder under OpenCV-android-sdk/sdk/native and paste under FtcRobotController. Rename the libs folder to "jniLibs". Repeat for TeamCode.
+    d. Copy libs folder under OpenCV-android-sdk/sdk/native. In Android Studio above the file browser, click the arrow next to "Android" and select "Project". Paste the libs folder under FtcRobotController/src/main. Rename the libs folder to "jniLibs". Repeat for TeamCode/src/main.
+
+    e. Go back to the "Android" view by clicking on the arrow next to "Project".
 
 4. Go to FtcRobotController > res > layout > activity_ftc_controller.xml. This file codes the UI elements for the main part of the app. It might be useful to learn some things about Android XML files first.
 
