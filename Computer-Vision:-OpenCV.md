@@ -5,7 +5,7 @@ You may follow the directions below to use the OpenCV library by itself:
 2. Follow [these directions](https://stackoverflow.com/a/27421494) to add OpenCV to the FTC Robot Controller. Perform steps 4 and 5 on both the FtcRobotController and TeamCode modules. Don't worry about the notes that come after step 6.
 3. Go to FtcRobotController > res > layout > activity_ftc_controller.xml. This file codes the UI elements for the main part of the app.  
     a. After the line that says ```xmlns:tools```, add the following line:
-        ```XML
+        ```Java
         xmlns:opencv="http://schemas.android.com/apk/res-auto"
         ```
 4. OpenCV has a weird quirk that messes everything up: it only works correctly in landscape orientation.
