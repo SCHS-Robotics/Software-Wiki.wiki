@@ -35,7 +35,7 @@ You may follow the directions below to use the OpenCV library by itself:
 
     d. Cut and paste ```android:id="@+id/entire_screen"``` from the outer layout to the new LinearLayout.
 
-    e. Scroll to the bottom. Just before the last line (which should read ```</FrameLayout>```), add ```</LinearLayout>```.
+    e. Scroll to the bottom. Just before the last line (which should be ```</FrameLayout>```), add ```</LinearLayout>```.
 
     f. In a new line after the ```</LinearLayout>``` and before the ```</FrameLayout>``` make an OpenCV JavaCameraView:
     ```
