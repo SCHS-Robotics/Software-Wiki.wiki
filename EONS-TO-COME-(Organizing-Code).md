@@ -245,5 +245,3 @@ public class SomeRedAutonomousWithExtraServo extends SomeRedAutonomous {
     }
 }
 ```
- 
-Future topics: Basic Encoders (speed vs power, max rpm, zero power behavior), OpenCV, Buttons and SharedPreferences
