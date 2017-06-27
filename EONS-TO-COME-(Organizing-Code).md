@@ -6,7 +6,9 @@ EONS TO COME is meant to alleviate code organization problems, the biggest of wh
 
 **Challenge**: You have a red autonomous program and a blue autonomous program. They do pretty much the same thing, but the robot goes left on the red alliance where on the blue alliance it goes right, and vice versa. However, you DON'T want to make 2 different OpModes with nearly identical code. And what if you want many slightly different variations for your autonomous program?
 
-**Solution**: Inheritance! – But it's more than that. This organization method is meant to be intuitive while also teaching you important things about the Java programming language.
+**Solution**: Java Inheritance! – But it's more than that. This organization method is meant to be intuitive while also teaching you important things about the Java programming language. It is the WAY TO JAM. That is, it Will Allow You To Obtain Java Abilities and Mastery.
+
+Ok, enough acronyms.
 
 Below is a diagram demonstrating a possible way to organize code for the Velocity Vortex game. You may wonder what "abstract" means, but otherwise it should seem pretty straightforward.
 
@@ -176,9 +178,9 @@ Some terminology was left out of this to avoid tangents, but this is kind of of 
 ### More on Inheritance - Variables
 By now you have some idea about the keyword "Override" preceded by an "@". ```@Override``` does not actually do anything, but signifies that a method is defining a different functionality from one with the same declaration in its superclass (like when you override ```runOpMode()```).
 
-When you have an instance of a class, no matter the context, and you call a method that is overridden in that class, the new version of the method will always be used, rather than the version in the superclass. The same thing cannot be done with variables. Method and variable inheritance is pretty complex and nuanced, but the gist of it is that you cannot "override" variables like you can with methods.
+When you have an instance of a class, no matter the context, and you call a method which that class overrides, the new version of the method will always be used, rather than the version in the superclass. That is to say, the ```@Override``` does what it says it does. The same thing cannot be done with variables. Method and variable inheritance is pretty complex and nuanced, but the gist of it is that you cannot "override" variables like you can with methods.
 
-Why bring this up? Because you might want to override variables in certain cases, such as an integer for the number of times to move a servo, or simply a string which says the alliance color. The way to do this is simply to use methods with a return value.
+Why bring this up? Because you might want to override variables, particularly constants, in certain cases, such as an integer for the number of times to move a servo, or simply a string which says the alliance color. The way to do this is simply to use methods with a return value.
 
 Overall, using inheritance and simple methods is a great way to make many slightly different versions for an autonomous program. Below is an example with an abstract SomeAutonomous class and its subclasses, focusing on the red alliance (the blue alliance will be very similar):
 ```Java
@@ -245,3 +247,6 @@ public class SomeRedAutonomousWithExtraServo extends SomeRedAutonomous {
     }
 }
 ```
+
+**Wow, it's the bottom of the page! Congratulations!**
+**This page touched on a bunch of different tools which are all related to Inheritance in Java, and they can be used in many more ways that aren't shown in the examples. The final advice shall hereby be declared: Think outside the box.**
