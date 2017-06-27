@@ -158,7 +158,7 @@ In the diagram at the top of the page, there are other abstract classes besides 
     }
     ```
 
-**That's it! Those are all the main parts of EONS TO COME, Eight O Nine Seven's Trademarked Original Code Organization Method for Efficiency. Keep in mind that the examples used here are just examples. Get creative with what you know about inheritance and abstract classes to organize your code intuitively.**
+**That's it! Those are all the main parts of EONS TO COME, Eight O Nine Seven's Trademarked Original Code Organization Method for Efficiency. Keep in mind that the examples used here are just examples. Think outside the box and get creative with what you know about inheritance and abstract classes to organize your code intuitively.**
 
 ## Other Useful Stuff
 ### More on Inheritance - Terminology
@@ -248,5 +248,6 @@ public class SomeRedAutonomousWithExtraServo extends SomeRedAutonomous {
 }
 ```
 
-**Wow, it's the bottom of the page! Congratulations!**
-**This page touched on a bunch of different tools which are all related to Inheritance in Java, and they can be used in many more ways that aren't shown in the examples. The final advice shall hereby be declared: Think outside the box.**
+**Wow, it's the bottom of the page! Congratulations on making it this far!**
+
+**As mentioned, remember to think outside the box when putting all of these tools to use.**
