@@ -21,6 +21,10 @@ public class ColorBlobDetector {
     // Lower and Upper bounds for range checking in HSV color space
     private Scalar mLowerBound = new Scalar(0);
     private Scalar mUpperBound = new Scalar(0);
+    private Scalar mMinBound = new Scalar(0);
+    private Scalar mMaxBound = new Scalar(0);
+    private boolean minHueBelow0;
+    private boolean maxHueAbove255;
     // Minimum contour area in percent for contours filtering
     private static double mMinContourArea = 0.1;
     // Color radius for range checking in HSV color space
@@ -48,6 +52,16 @@ public class ColorBlobDetector {
         mLowerBound.val[0] = minH;
         mUpperBound.val[0] = maxH;
 
+        minHueBelow0 = false;
+        maxHueAbove255 = false;
+        if (minH < 0) {
+            minHueBelow0 = true;
+            mLowerBound.val[0] += 256;
+        } else if (maxH > 255) {
+            maxHueAbove255 = true;
+            mUpperBound.val[0] -= 256;
+        }
+
         mLowerBound.val[1] = hsvColor.val[1] - mColorRadius.val[1];
         mUpperBound.val[1] = hsvColor.val[1] + mColorRadius.val[1];
 
@@ -56,6 +70,16 @@ public class ColorBlobDetector {
 
         mLowerBound.val[3] = 0;
         mUpperBound.val[3] = 255;
+
+        mMinBound.val[0] = 0;
+        mMinBound.val[1] = mLowerBound.val[1];
+        mMinBound.val[2] = mLowerBound.val[2];
+        mMinBound.val[3] = mLowerBound.val[3];
+
+        mMaxBound.val[0] = 255;
+        mMaxBound.val[1] = mUpperBound.val[1];
+        mMaxBound.val[2] = mUpperBound.val[2];
+        mMaxBound.val[3] = mUpperBound.val[3];
 
         Mat spectrumHsv = new Mat(1, (int) (maxH - minH), CvType.CV_8UC3);
 
@@ -85,19 +109,13 @@ public class ColorBlobDetector {
 
         Imgproc.cvtColor(mPyrDownMat, mHsvMat, Imgproc.COLOR_RGB2HSV_FULL);
 
-        if (mLowerBound.val[0] < 0) {
-            Scalar lowBound = new Scalar(mLowerBound.val[0] + 256, mLowerBound.val[1], mLowerBound.val[2], mLowerBound.val[3]);
-            Scalar minBound = new Scalar(0, mLowerBound.val[1], mLowerBound.val[2], mLowerBound.val[3]);
-            Scalar maxBound = new Scalar(255, mUpperBound.val[1], mUpperBound.val[2], mUpperBound.val[3]);
-            Core.inRange(mHsvMat, minBound, mUpperBound, mMask1);
-            Core.inRange(mHsvMat, lowBound, maxBound, mMask2);
+        if (minHueBelow0) {
+            Core.inRange(mHsvMat, mMinBound, mUpperBound, mMask1);
+            Core.inRange(mHsvMat, mLowerBound, mMaxBound, mMask2);
             Core.bitwise_or(mMask2, mMask1, mMask);
-        } else if (mUpperBound.val[0] > 255) {
-            Scalar highBound = new Scalar(mUpperBound.val[0] - 256, mUpperBound.val[1], mUpperBound.val[2], mUpperBound.val[3]);
-            Scalar minBound = new Scalar(0, mLowerBound.val[1], mLowerBound.val[2], mLowerBound.val[3]);
-            Scalar maxBound = new Scalar(255, mUpperBound.val[1], mUpperBound.val[2], mUpperBound.val[3]);
-            Core.inRange(mHsvMat, minBound, highBound, mMask1);
-            Core.inRange(mHsvMat, mLowerBound, maxBound, mMask2);
+        } else if (maxHueAbove255) {
+            Core.inRange(mHsvMat, mMinBound, mUpperBound, mMask1);
+            Core.inRange(mHsvMat, mLowerBound, mMaxBound, mMask2);
             Core.bitwise_or(mMask2, mMask1, mMask);
         } else {
             Core.inRange(mHsvMat, mLowerBound, mUpperBound, mMask);
