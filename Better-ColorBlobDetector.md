@@ -23,8 +23,7 @@ public class ColorBlobDetector {
     private Scalar mUpperBound = new Scalar(0);
     private Scalar mMinBound = new Scalar(0);
     private Scalar mMaxBound = new Scalar(0);
-    private boolean minHueBelow0;
-    private boolean maxHueAbove255;
+    private boolean hueOutOfRange;
     // Minimum contour area in percent for contours filtering
     private static double mMinContourArea = 0.1;
     // Color radius for range checking in HSV color space
@@ -52,13 +51,12 @@ public class ColorBlobDetector {
         mLowerBound.val[0] = minH;
         mUpperBound.val[0] = maxH;
 
-        minHueBelow0 = false;
-        maxHueAbove255 = false;
+        hueOutOfRange = false;
         if (minH < 0) {
-            minHueBelow0 = true;
+            hueOutOfRange = true;
             mLowerBound.val[0] += 256;
         } else if (maxH > 255) {
-            maxHueAbove255 = true;
+            hueOutOfRange = true;
             mUpperBound.val[0] -= 256;
         }
 
@@ -109,11 +107,7 @@ public class ColorBlobDetector {
 
         Imgproc.cvtColor(mPyrDownMat, mHsvMat, Imgproc.COLOR_RGB2HSV_FULL);
 
-        if (minHueBelow0) {
-            Core.inRange(mHsvMat, mMinBound, mUpperBound, mMask1);
-            Core.inRange(mHsvMat, mLowerBound, mMaxBound, mMask2);
-            Core.bitwise_or(mMask2, mMask1, mMask);
-        } else if (maxHueAbove255) {
+        if (hueOutOfRange) {
             Core.inRange(mHsvMat, mMinBound, mUpperBound, mMask1);
             Core.inRange(mHsvMat, mLowerBound, mMaxBound, mMask2);
             Core.bitwise_or(mMask2, mMask1, mMask);
