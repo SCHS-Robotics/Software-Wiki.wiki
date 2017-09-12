@@ -3,7 +3,7 @@ One option for OpenCV is to use [FTCVision](https://github.com/lasarobotics/FTCV
 You may follow the directions below to use the OpenCV library by itself:
 1. Go to [opencv.org](http://opencv.org), click on Releases, and click on Android Pack. Download.
 2. Open the Android SDK Manager in Android Studio (Preferences > Appearance & Behavior > System Settings > Android SDK). Click on SDK Tools and download the NDK.
-3. Add the OpenCV library to the FTC Robot Controller. The following is derived from [this answer on Stack Overflow](https://stackoverflow.com/a/27421494).
+3. Add the OpenCV library to the FTC Robot Controller using the steps below. The following is derived from [this answer on Stack Overflow](https://stackoverflow.com/a/27421494).
 
     a. Import OpenCV to Android Studio, from File -> New -> Import Module, choose OpenCV-android-sdk/sdk/java folder in the unzipped opencv archive.
 
