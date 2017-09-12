@@ -90,10 +90,11 @@ You may follow the directions below to use the OpenCV library by itself:
     };
     ```
     
-    d. In the ```onCreate()``` method, add the following. It must come after ```setContentView(R.layout.activity_ftc_controller);```:
+    d. In the ```onCreate()``` method, add the following:
     ```Java
     mOpenCvCameraView = (JavaCameraView) findViewById(R.id.cameraView);
     ```
+    This must come after ```setContentView(R.layout.activity_ftc_controller);```
 
     e. Add the following code to the end of the ```onResume()``` method:
     ```Java
