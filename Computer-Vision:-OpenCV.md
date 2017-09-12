@@ -9,9 +9,9 @@ You may follow the directions below to use the OpenCV library by itself:
 
     b. Update build.gradle under imported OpenCV module to update 4 fields to match your project build.gradle: compileSdkVersion, buildToolsVersion, minSdkVersion, and targetSdkVersion.
 
-    c. Right click on FtcRobotController > Open Module Settings, and select the Dependencies tab. Click + icon at bottom, choose Module Dependency and select the imported OpenCV module. Repeat for TeamCode.
+    c. Right click on FtcRobotController > Open Module Settings, and select the Dependencies tab. Click + icon at bottom, choose Module Dependency and select the imported OpenCV module. Do the same for TeamCode.
 
-    d. Copy libs folder under OpenCV-android-sdk/sdk/native. In Android Studio above the file browser, click the arrow next to "Android" and select "Project". Paste the libs folder under FtcRobotController/src/main. Rename the libs folder to "jniLibs". Repeat for TeamCode/src/main.
+    d. Copy libs folder under OpenCV-android-sdk/sdk/native. In Android Studio above the file browser, click the arrow next to "Android" and select "Project". Paste the libs folder under FtcRobotController/src/main. Rename the libs folder to "jniLibs". Do the same for TeamCode/src/main.
 
     e. Go back to the "Android" view by clicking on the arrow next to "Project".
 
