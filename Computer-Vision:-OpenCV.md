@@ -183,4 +183,8 @@ public class SomeOpMode extends LinearOpMode implements CameraBridgeViewBase.CvC
 
 11. Go back to the "OpenCV-android-sdk" folder you downloaded and look at the samples. Depending on your needs, it might be a good idea to build off of the "color-blob-detection" program.
 
+###Extra Tips:
+
 Check out this [improved ColorBlobDetector class](/SCHS-Robotics/Software-Wiki/wiki/Better-ColorBlobDetector). The sole improvement is that it is able to look for the color red while allowing for both pinkish and orangish hues. This isn't possible in the one provided by OpenCV because the color spectrum for HSV starts and ends at red, so only one side of the spectrum could be used at a time. The improved version is able to treat the color wheel as an actual wheel, without sacrificing performance.
+
+[This documentation](http://docs.opencv.org/trunk/dd/d49/tutorial_py_contour_features.html) for OpenCV details what you can do with contours, which are the type of object you get from ColorBlobDetector. The documentation is in python but just replace ```cv2``` in their code with ```Imgproc``` and you are mostly good to go.
