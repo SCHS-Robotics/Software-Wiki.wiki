@@ -53,6 +53,3 @@ If your encoderTicksPerSecond is greater than 4000, you might be out of luck. Up
 TETRIX_MOTOR_TICKS_PER_REVOLUTION = 1440
 MAX_PID_DEGREES_PER_SECOND = 1000
 1440 * 1000 / 360 = **4000**
-
-
-Final thoughts: The reason I though it was important to explain this simple process here is that it is really easy to be oblivious of step 2.
