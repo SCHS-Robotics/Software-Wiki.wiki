@@ -50,6 +50,8 @@ If your encoderTicksPerSecond is greater than 4000, you might be out of luck. Up
         }
 ```
 
-TETRIX_MOTOR_TICKS_PER_REVOLUTION = 1440 
-MAX_PID_DEGREES_PER_SECOND = 1000 
+TETRIX_MOTOR_TICKS_PER_REVOLUTION = 1440
+
+MAX_PID_DEGREES_PER_SECOND = 1000
+
 1440 * 1000 / 360 = **4000**
