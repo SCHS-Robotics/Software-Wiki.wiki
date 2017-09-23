@@ -15,7 +15,9 @@ You may follow the directions below to use the OpenCV library by itself:
 
     e. Go back to the "Android" view by clicking on the arrow next to "Project".
 
-4. Go to FtcRobotController > res > layout > activity_ftc_controller.xml. This file codes the UI elements for the main part of the app. It might be useful to learn some things about Android XML files first. The following steps will make the camera view cover the entire screen when an OpMode is running and using OpenCV, but you are welcome to find a different way to add the camera view to the layout.
+4. Go to FtcRobotController src > res > layout > activity_ftc_controller.xml. This file codes the UI elements for the main part of the app. It might be useful to learn some things about Android XML files first. The following steps will make the camera view cover the entire screen when an OpMode is running and using OpenCV, but you are welcome to find a different way to add the camera view to the layout.
+
+    -. Select "Text" at the bottom of the opened window, as opposed to design.
 
     a. After the line that says ```xmlns:tools```, add the following line:
     ```
