@@ -10,6 +10,8 @@
 
 * [Using Multiple Range Sensors](/SCHS-Robotics/Software-Wiki/wiki/Integrating-with-Electronics#using-multiple-range-sensors)
 
+* [REV expansion hub(/SCHS-Robotics/Software-Wiki/wiki)
+
 [OpMode Basics](/SCHS-Robotics/Software-Wiki/wiki/OpMode-Basics)
 
 * [The Standard OpMode](/SCHS-Robotics/Software-Wiki/wiki/OpMode-Basics#the-standard-opmode)
