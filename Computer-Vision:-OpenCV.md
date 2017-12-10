@@ -119,7 +119,11 @@ You may follow the directions below to use the OpenCV library by itself:
     public final static Handler turnOnCameraView = new Handler() {
         @Override
         public void handleMessage(Message msg) {
+            if (mOpenCvCameraView.isEnabled())
+                mOpenCvCameraView.disableView();
             mOpenCvCameraView.setVisibility(View.VISIBLE);
+            mOpenCvCameraView.setCvCameraViewListener((CameraBridgeViewBase.CvCameraViewListener2) msg.obj);
+            mOpenCvCameraView.enableView();
         }
     };
 
@@ -127,22 +131,18 @@ You may follow the directions below to use the OpenCV library by itself:
         @Override
         public void handleMessage(Message msg) {
             mOpenCvCameraView.setVisibility(View.GONE);
+            mOpenCvCameraView.disableView();
         }
     };
     ```
 9. It's finally OpMode time! The following two methods will be used whenever you use OpenCV in an OpMode, so put them somewhere accessible, preferably in BaseOpMode, if you are familiar with [EONS TO COME (Organizing Code)](/SCHS-Robotics/Software-Wiki/wiki/EONS-TO-COME-(Organizing-Code)):
     ```Java
     public void startOpenCV(CameraBridgeViewBase.CvCameraViewListener2 cameraViewListener) {
-        if (FtcRobotControllerActivity.mOpenCvCameraView.isEnabled())
-            FtcRobotControllerActivity.mOpenCvCameraView.disableView();
-        FtcRobotControllerActivity.turnOnCameraView.obtainMessage().sendToTarget();
-        FtcRobotControllerActivity.mOpenCvCameraView.setCvCameraViewListener(cameraViewListener);
-        FtcRobotControllerActivity.mOpenCvCameraView.enableView();
+        FtcRobotControllerActivity.turnOnCameraView.obtainMessage(1, cameraViewListener).sendToTarget();
     }
 
     public void stopOpenCV() {
         FtcRobotControllerActivity.turnOffCameraView.obtainMessage().sendToTarget();
-        FtcRobotControllerActivity.mOpenCvCameraView.disableView();
     }
     ```
 10. Here is an example OpMode that uses OpenCV, but does nothing with it:
