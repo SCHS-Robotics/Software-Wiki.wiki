@@ -16,6 +16,8 @@ dependencies {
 }
 ```
 and paste it right below the line `apply from: '../build.common.gradle'`
+
+d. test
  
 4. Go to FtcRobotController src > res > layout > activity_ftc_controller.xml. This file codes the UI elements for the main part of the app. It might be useful to learn some things about Android XML files first. The following steps will make the camera view cover the entire screen when an OpMode is running and using OpenCV, but you are welcome to find a different way to add the camera view to the layout.
 
