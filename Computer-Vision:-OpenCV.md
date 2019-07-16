@@ -104,7 +104,7 @@ You may follow the directions below to use the OpenCV library by itself:
     ```
     This must come after ```setContentView(R.layout.activity_ftc_controller);```
 
-    e. Add the following code to the end of the ```onResume()``` method:
+    e. Add the following code to the end of the ```onResume()``` method (Change OpenCV version to closest one to your version):
     ```Java
     if (!OpenCVLoader.initDebug()) {
         Log.d(TAG, "Internal OpenCV library not found. Using OpenCV Manager for initialization");
