@@ -15,7 +15,9 @@ You may follow the directions below to use the OpenCV library by itself:
         implementation project(path: ':openCVLibrary341dev')
     }
     ```
-    
+    and paste it right below the line `apply from: '../build.common.gradle'`
+
+    d. In your computer's file browser, copy the libs folder under OpenCV-android-sdk/sdk/native. Above Android Studio's file browser, click the arrow next to "Android" and select "Project". Paste the libs folder under FtcRobotController/src/main. Rename the libs folder to "jniLibs". Do the same for TeamCode/src/main.
 
     e. Go back to the "Android" view by clicking on the arrow next to "Project".
  
