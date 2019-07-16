@@ -11,15 +11,15 @@ You may follow the directions below to use the OpenCV library by itself:
 
     c. Right click on FtcRobotController > Open Module Settings, and select the Dependencies tab. Click + icon at bottom, choose Module Dependency and select the imported OpenCV module. Do the same for TeamCode. Due to a recent FTC app update, the computer incorrectly adds the dependency for the teamcode module. To fix this, go into TeamCode's build.gradle file and cut (not copy) 
 ```java
-dependencies {
-    implementation project(path: ':openCVLibrary341dev')
-}
+    dependencies {
+        implementation project(path: ':openCVLibrary341dev')
+    }
 ```
-and paste it right below the line `apply from: '../build.common.gradle'`
+    and paste it right below the line `apply from: '../build.common.gradle'`
 
- d. In your computer's file browser, copy the libs folder under OpenCV-android-sdk/sdk/native. Above Android Studio's file browser, click the arrow next to "Android" and select "Project". Paste the libs folder under FtcRobotController/src/main. Rename the libs folder to "jniLibs". Do the same for TeamCode/src/main.
+    d. In your computer's file browser, copy the libs folder under OpenCV-android-sdk/sdk/native. Above Android Studio's file browser, click the arrow next to "Android" and select "Project". Paste the libs folder under FtcRobotController/src/main. Rename the libs folder to "jniLibs". Do the same for TeamCode/src/main.
 
- e. Go back to the "Android" view by clicking on the arrow next to "Project".
+    e. Go back to the "Android" view by clicking on the arrow next to "Project".
  
 4. Go to FtcRobotController src > res > layout > activity_ftc_controller.xml. This file codes the UI elements for the main part of the app. It might be useful to learn some things about Android XML files first. The following steps will make the camera view cover the entire screen when an OpMode is running and using OpenCV, but you are welcome to find a different way to add the camera view to the layout.
 
