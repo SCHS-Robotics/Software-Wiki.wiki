@@ -10,12 +10,8 @@ You may follow the directions below to use the OpenCV library by itself:
     b. Update build.gradle (Module: openCVLibrary) to update 4 fields to match your project build.gradle (Module: FtcRobotController). The fields that need updating are compileSdkVersion, buildToolsVersion, minSdkVersion, and targetSdkVersion. buildToolsVersion, however, seems to not be included in the most recent updates to the ftc app. Also, making compileSdkVersion, buildToolsVersion, and minSdkVersion too recent triggers android's security precautions and prevents the app from being uploaded, so as a precaution set compileSdkVersion to 23 and the other two settings to 19. Ignore any red underlines you get; they are warnings, not errors.
 
     c. Right click on FtcRobotController > Open Module Settings, and select the Dependencies tab. Click + icon at bottom, choose Module Dependency and select the imported OpenCV module. Do the same for TeamCode. Due to a recent FTC app update, the computer incorrectly adds the dependency for the teamcode module. To fix this, go into TeamCode's build.gradle file and cut (not copy) 
-```java
-dependencies {
-    implementation project(path: ':openCVLibrary341dev')
-}
-```
-and paste it right below the line 
+
+and paste it right below the line `apply from: '../build.common.gradle'`
  
     d. In your computer's file browser, copy the libs folder under OpenCV-android-sdk/sdk/native. Above Android Studio's file browser, click the arrow next to "Android" and select "Project". Paste the libs folder under FtcRobotController/src/main. Rename the libs folder to "jniLibs". Do the same for TeamCode/src/main.
 
